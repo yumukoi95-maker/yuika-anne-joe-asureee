@@ -65,15 +65,15 @@
       box-shadow: 0 10px 25px rgba(0, 210, 255, 0.4), 0 0 0 3px #00e5ff;
     }
     .card-selectable {
-      transition: transform 0.16s ease, box-shadow 0.16s ease, border-color 0.16s ease;
+      transition: transform 0.14s ease, box-shadow 0.14s ease, border-color 0.14s ease;
       cursor: pointer;
     }
     .card-selectable:hover, .card-selectable.focused {
-      transform: translateY(-4px) scale(1.02);
-      box-shadow: 0 14px 32px rgba(0, 210, 255, 0.45), 0 0 0 3px #ffd84d;
+      transform: translateY(-3px) scale(1.02);
+      box-shadow: 0 12px 26px rgba(0, 210, 255, 0.45), 0 0 0 3px #ffd84d;
     }
-    .card-p1 { box-shadow: 0 0 0 3px #00e5ff, 0 12px 28px rgba(0, 229, 255, 0.5) !important; }
-    .card-p2 { box-shadow: 0 0 0 3px #ff4d8d, 0 12px 28px rgba(255, 77, 141, 0.5) !important; }
+    .card-p1 { box-shadow: 0 0 0 3px #00e5ff, 0 10px 24px rgba(0, 229, 255, 0.5) !important; }
+    .card-p2 { box-shadow: 0 0 0 3px #ff4d8d, 0 10px 24px rgba(255, 77, 141, 0.5) !important; }
 
     .title-glow {
       text-shadow: 0 4px 0 #0a2a5e, 0 10px 30px rgba(0, 195, 255, 0.65);
@@ -89,7 +89,6 @@
     .ps-cross { color: #60a5fa; border-color: #60a5fa; }
     .ps-circle { color: #f87171; border-color: #f87171; }
     .ps-square { color: #f472b6; border-color: #f472b6; }
-    .ps-triangle { color: #34d399; border-color: #34d399; }
 
     .speed-lines {
       position: fixed; inset: 0; pointer-events: none; z-index: 5;
@@ -103,17 +102,13 @@
       box-shadow: 0 0 16px rgba(0,0,0,0.7);
       z-index: 9; pointer-events: none;
     }
-    .countdown-pop {
-      animation: popIn 0.45s cubic-bezier(.17,.89,.32,1.28);
-    }
+    .countdown-pop { animation: popIn 0.45s cubic-bezier(.17,.89,.32,1.28); }
     @keyframes popIn {
       0% { transform: scale(2.1); opacity: 0; }
       70% { transform: scale(0.95); opacity: 1; }
       100% { transform: scale(1); opacity: 1; }
     }
-    .hype-pop {
-      animation: hypeFloat 1.05s cubic-bezier(.16,.84,.44,1) forwards;
-    }
+    .hype-pop { animation: hypeFloat 1.05s cubic-bezier(.16,.84,.44,1) forwards; }
     @keyframes hypeFloat {
       0% { transform: translate(-50%, 10px) scale(0.6); opacity: 0; }
       20% { transform: translate(-50%, -12px) scale(1.15); opacity: 1; }
@@ -122,10 +117,9 @@
     }
     .font-tech { font-family: 'Rajdhani', sans-serif; }
     .hidden-screen { display: none !important; }
-    /* Custom scrollbar for level select */
     ::-webkit-scrollbar { width: 6px; height: 6px; }
-    ::-webkit-scrollbar-track { background: rgba(15,23,42,0.4); border-radius: 99px; }
-    ::-webkit-scrollbar-thumb { background: rgba(56,189,248,0.6); border-radius: 99px; }
+    ::-webkit-scrollbar-track { background: rgba(15,23,42,0.45); border-radius: 99px; }
+    ::-webkit-scrollbar-thumb { background: rgba(56,189,248,0.65); border-radius: 99px; }
   </style>
 </head>
 <body>
@@ -137,7 +131,7 @@
   <!-- Split Screen Divider (2P Mode) -->
   <div id="split-divider" class="split-divider hidden-screen"></div>
 
-  <!-- Top-Right Persistent Status Bar (PS5 Controllers, Touch & Audio) -->
+  <!-- Top-Right Persistent Status Bar -->
   <div class="fixed top-3 right-3 z-30 flex items-center gap-2 interactive">
     <div id="badge-p1-pad" class="hidden md:flex items-center gap-1.5 px-3 py-1.5 rounded-full glass-panel text-xs font-bold tracking-wide text-slate-300">
       <span class="w-2.5 h-2.5 rounded-full bg-slate-500" id="dot-p1-pad"></span>
@@ -168,24 +162,36 @@
   <div id="screen-title" class="ui-layer flex flex-col items-center justify-between py-10 px-4">
     <div class="mt-4 text-center">
       <div class="inline-flex items-center gap-2 px-4 py-1 rounded-full bg-amber-400/20 border border-amber-300/50 text-amber-200 text-xs font-extrabold tracking-widest uppercase mb-3">
-        <span>🏆</span> 7 ATHLETES • 6 LEVELS (EASY TO ALMOST IMPOSSIBLE) • PS5 DUALSENSE READY
+        <span>🏆</span> 19 ATHLETES • 6 LEVELS (EASY TO ALMOST IMPOSSIBLE) • PS5 DUALSENSE READY
       </div>
       <h1 class="text-5xl sm:text-7xl md:text-8xl font-black italic tracking-tight title-glow leading-none">
         <span class="bg-clip-text text-transparent bg-gradient-to-b from-white via-cyan-100 to-cyan-400">SKYLINE</span>
         <span class="bg-clip-text text-transparent bg-gradient-to-b from-amber-200 via-amber-400 to-orange-500">ATHLETICS</span>
       </h1>
-      <p class="text-cyan-200 font-bold tracking-[0.22em] text-xs sm:text-sm mt-2.5 uppercase drop-shadow">
-        T.KOI • JOE • YUIKA • ANNE • SOWA • HONOKA • SAKITO
+      <p class="text-cyan-200 font-bold tracking-[0.16em] text-[11px] sm:text-xs mt-2.5 uppercase drop-shadow max-w-3xl mx-auto">
+        T.KOI • JOE • YUIKA • ANNE • SOWA • HONOKA • SAKITO • SORA • SARA • YUTO • AO • HARUAKI • KYOMA • FUMIO • HANAMI • HIMARI • AISEI • YAYOI • FUKI
       </p>
     </div>
 
-    <div class="flex flex-col sm:flex-row gap-4 interactive mb-6 w-full max-w-xl justify-center">
-      <button id="btn-play-1p" data-menu-idx="0" class="aaa-btn aaa-btn-gold rounded-2xl px-7 py-4 text-lg font-black tracking-wide flex-1 flex items-center justify-center gap-2">
-        <span>🏃</span> 1P ADVENTURE
-      </button>
-      <button id="btn-play-2p" data-menu-idx="1" class="aaa-btn aaa-btn-pink rounded-2xl px-7 py-4 text-lg font-black tracking-wide flex-1 flex items-center justify-center gap-2">
-        <span>👥</span> 2P SPLIT-SCREEN
-      </button>
+    <div class="flex flex-col items-center gap-3.5 interactive mb-4 w-full max-w-xl">
+      <!-- Race Field Size Toggle -->
+      <div class="glass-panel rounded-full p-1 flex items-center gap-1">
+        <button id="btn-field-19" class="px-4 py-1.5 rounded-full text-xs font-black tracking-wide bg-amber-400 text-slate-950 transition">
+          🎉 ALL 19 FESTIVAL
+        </button>
+        <button id="btn-field-8" class="px-4 py-1.5 rounded-full text-xs font-black tracking-wide text-slate-200 hover:text-white transition">
+          ⚡ 8 RACERS (PRO)
+        </button>
+      </div>
+
+      <div class="flex flex-col sm:flex-row gap-4 w-full justify-center">
+        <button id="btn-play-1p" data-menu-idx="0" class="aaa-btn aaa-btn-gold rounded-2xl px-7 py-4 text-lg font-black tracking-wide flex-1 flex items-center justify-center gap-2">
+          <span>🏃</span> 1P ADVENTURE
+        </button>
+        <button id="btn-play-2p" data-menu-idx="1" class="aaa-btn aaa-btn-pink rounded-2xl px-7 py-4 text-lg font-black tracking-wide flex-1 flex items-center justify-center gap-2">
+          <span>👥</span> 2P SPLIT-SCREEN
+        </button>
+      </div>
     </div>
 
     <div class="glass-panel rounded-full px-5 py-2 text-xs sm:text-sm font-semibold text-cyan-100 flex flex-wrap items-center justify-center gap-4">
@@ -195,69 +201,77 @@
     </div>
   </div>
 
-  <!-- ==================== 2. CHARACTER SELECT SCREEN ==================== -->
-  <div id="screen-charselect" class="ui-layer hidden-screen flex flex-col justify-between p-4 sm:p-6">
+  <!-- ==================== 2. CHARACTER SELECT SCREEN (19 ATHLETES) ==================== -->
+  <div id="screen-charselect" class="ui-layer hidden-screen flex flex-col justify-between p-3 sm:p-5">
     <!-- Header -->
     <div class="flex items-center justify-between interactive">
       <button id="btn-char-back" class="aaa-btn-dark rounded-xl px-4 py-2 text-sm font-bold flex items-center gap-2">
         <span class="ps-badge ps-circle">○</span> BACK
       </button>
       <div class="text-center">
-        <h2 class="text-2xl sm:text-4xl font-black italic tracking-wide title-glow">SELECT YOUR ATHLETE (7 ROSTER)</h2>
-        <p id="char-mode-subtitle" class="text-xs sm:text-sm font-bold text-amber-300 tracking-widest uppercase">1P ADVENTURE MODE • ALL 7 RACE TOGETHER!</p>
+        <h2 class="text-xl sm:text-3xl font-black italic tracking-wide title-glow">SELECT YOUR ATHLETE (19 ROSTER)</h2>
+        <p id="char-mode-subtitle" class="text-[11px] sm:text-xs font-bold text-amber-300 tracking-widest uppercase">1P ADVENTURE • ALL 19 FESTIVAL</p>
       </div>
-      <div class="w-24"></div>
-    </div>
-
-    <!-- Middle area leaves center open for live 3D rotating character pedestals -->
-    <div class="flex-1 flex items-end justify-between gap-4 my-2 pointer-events-none">
-      <!-- P1 Info Card -->
-      <div id="p1-stat-panel" class="glass-panel rounded-2xl p-4 w-64 sm:w-72 interactive">
-        <div class="flex items-center justify-between mb-1">
-          <span class="px-2.5 py-0.5 rounded-full bg-cyan-500/30 border border-cyan-400 text-cyan-200 text-xs font-black">PLAYER 1</span>
-          <span id="p1-role-tag" class="text-xs font-bold text-amber-300">BALANCED PRO</span>
-        </div>
-        <h3 id="p1-char-name" class="text-2xl font-black tracking-wide">T.Koi</h3>
-        <p id="p1-char-desc" class="text-xs text-slate-300 mb-3">Adult Man • Balanced Pro Coach</p>
-        <div class="space-y-1.5 text-xs font-bold">
-          <div class="flex items-center gap-2"><span class="w-16 text-cyan-200">SPEED</span><div class="flex-1 h-2 bg-slate-800 rounded-full overflow-hidden"><div id="p1-bar-speed" class="h-full bg-gradient-to-r from-cyan-400 to-blue-500 rounded-full transition-all duration-300" style="width:88%"></div></div></div>
-          <div class="flex items-center gap-2"><span class="w-16 text-emerald-200">JUMP</span><div class="flex-1 h-2 bg-slate-800 rounded-full overflow-hidden"><div id="p1-bar-jump" class="h-full bg-gradient-to-r from-emerald-400 to-teal-500 rounded-full transition-all duration-300" style="width:86%"></div></div></div>
-          <div class="flex items-center gap-2"><span class="w-16 text-amber-200">TURBO</span><div class="flex-1 h-2 bg-slate-800 rounded-full overflow-hidden"><div id="p1-bar-stamina" class="h-full bg-gradient-to-r from-amber-400 to-orange-500 rounded-full transition-all duration-300" style="width:88%"></div></div></div>
-          <div class="flex items-center gap-2"><span class="w-16 text-pink-200">STABILITY</span><div class="flex-1 h-2 bg-slate-800 rounded-full overflow-hidden"><div id="p1-bar-boost" class="h-full bg-gradient-to-r from-pink-400 to-rose-500 rounded-full transition-all duration-300" style="width:88%"></div></div></div>
-        </div>
-        <button id="btn-p1-emote" class="mt-3 w-full aaa-btn-dark rounded-xl py-1.5 text-xs font-extrabold flex items-center justify-center gap-1.5">
-          <span class="ps-badge ps-square">□</span> CHEER EMOTE
-        </button>
-      </div>
-
-      <!-- P2 Info Card (Visible in 2P Mode) -->
-      <div id="p2-stat-panel" class="glass-panel rounded-2xl p-4 w-64 sm:w-72 interactive hidden-screen">
-        <div class="flex items-center justify-between mb-1">
-          <span class="px-2.5 py-0.5 rounded-full bg-pink-500/30 border border-pink-400 text-pink-200 text-xs font-black">PLAYER 2</span>
-          <span id="p2-role-tag" class="text-xs font-bold text-amber-300">TOP SPEED</span>
-        </div>
-        <h3 id="p2-char-name" class="text-2xl font-black tracking-wide">Joe</h3>
-        <p id="p2-char-desc" class="text-xs text-slate-300 mb-3">Boy • Top Speed Specialist</p>
-        <div class="space-y-1.5 text-xs font-bold">
-          <div class="flex items-center gap-2"><span class="w-16 text-cyan-200">SPEED</span><div class="flex-1 h-2 bg-slate-800 rounded-full overflow-hidden"><div id="p2-bar-speed" class="h-full bg-gradient-to-r from-cyan-400 to-blue-500 rounded-full transition-all duration-300" style="width:96%"></div></div></div>
-          <div class="flex items-center gap-2"><span class="w-16 text-emerald-200">JUMP</span><div class="flex-1 h-2 bg-slate-800 rounded-full overflow-hidden"><div id="p2-bar-jump" class="h-full bg-gradient-to-r from-emerald-400 to-teal-500 rounded-full transition-all duration-300" style="width:84%"></div></div></div>
-          <div class="flex items-center gap-2"><span class="w-16 text-amber-200">TURBO</span><div class="flex-1 h-2 bg-slate-800 rounded-full overflow-hidden"><div id="p2-bar-stamina" class="h-full bg-gradient-to-r from-amber-400 to-orange-500 rounded-full transition-all duration-300" style="width:86%"></div></div></div>
-          <div class="flex items-center gap-2"><span class="w-16 text-pink-200">STABILITY</span><div class="flex-1 h-2 bg-slate-800 rounded-full overflow-hidden"><div id="p2-bar-boost" class="h-full bg-gradient-to-r from-pink-400 to-rose-500 rounded-full transition-all duration-300" style="width:82%"></div></div></div>
-        </div>
-        <button id="btn-p2-emote" class="mt-3 w-full aaa-btn-dark rounded-xl py-1.5 text-xs font-extrabold flex items-center justify-center gap-1.5">
-          <span class="ps-badge ps-square">□</span> P2 EMOTE (Shift+Click card for P2)
-        </button>
-      </div>
-    </div>
-
-    <!-- Bottom Roster Bar (7 Athletes) & Confirm -->
-    <div class="flex flex-col lg:flex-row items-center justify-between gap-3 interactive">
-      <div id="roster-grid" class="grid grid-cols-4 sm:grid-cols-7 gap-2 flex-1 w-full">
-        <!-- Populated by JS -->
-      </div>
-      <button id="btn-char-confirm" class="aaa-btn aaa-btn-gold rounded-2xl px-7 py-3.5 text-base sm:text-lg font-black tracking-wide flex items-center gap-2 whitespace-nowrap">
-        <span class="ps-badge ps-cross">✕</span> CHOOSE LEVEL
+      <button id="btn-char-confirm" class="aaa-btn aaa-btn-gold rounded-xl px-5 py-2.5 text-sm sm:text-base font-black tracking-wide flex items-center gap-2">
+        <span class="ps-badge ps-cross">✕</span> COURSES
       </button>
+    </div>
+
+    <!-- Main Split: Left Scrollable 19-Athlete Grid | Right Open 3D Preview + Stat Cards -->
+    <div class="flex-1 flex flex-col lg:flex-row items-stretch justify-between gap-4 my-3 overflow-hidden">
+      <!-- Left: Scrollable 19-Character Grid -->
+      <div class="glass-panel rounded-2xl p-3 w-full lg:w-[46%] xl:w-[44%] flex flex-col interactive max-h-[42vh] lg:max-h-full">
+        <div class="flex items-center justify-between mb-2 px-1">
+          <span class="text-xs font-black tracking-widest text-cyan-200 uppercase">CHOOSE ATHLETE (19 TOTAL)</span>
+          <span id="p2-hint-txt" class="text-[10px] font-bold text-pink-300 hidden-screen">P2: Shift+Click or Pad 2</span>
+        </div>
+        <div id="roster-grid" class="grid grid-cols-3 sm:grid-cols-4 gap-2 overflow-y-auto pr-1 flex-1">
+          <!-- Populated by JS -->
+        </div>
+      </div>
+
+      <!-- Right: Transparent area over live 3D rotating stage + Bottom Stat Cards -->
+      <div class="flex-1 flex flex-col justify-end items-end gap-3 pointer-events-none">
+        <div class="flex flex-col sm:flex-row gap-3 w-full justify-end">
+          <!-- P1 Stat Card -->
+          <div id="p1-stat-panel" class="glass-panel rounded-2xl p-3.5 w-full sm:w-64 interactive">
+            <div class="flex items-center justify-between mb-1">
+              <span class="px-2 py-0.5 rounded-full bg-cyan-500/30 border border-cyan-400 text-cyan-200 text-[10px] font-black">PLAYER 1</span>
+              <span id="p1-role-tag" class="text-[11px] font-bold text-amber-300">BALANCED PRO</span>
+            </div>
+            <h3 id="p1-char-name" class="text-xl font-black tracking-wide leading-tight">T.Koi</h3>
+            <p id="p1-char-desc" class="text-[11px] text-slate-300 mb-2.5">Adult Man • Royal Blue & Gold</p>
+            <div class="space-y-1 text-[11px] font-bold">
+              <div class="flex items-center gap-2"><span class="w-16 text-cyan-200">SPEED</span><div class="flex-1 h-2 bg-slate-800 rounded-full overflow-hidden"><div id="p1-bar-speed" class="h-full bg-gradient-to-r from-cyan-400 to-blue-500 rounded-full transition-all duration-300" style="width:88%"></div></div></div>
+              <div class="flex items-center gap-2"><span class="w-16 text-emerald-200">JUMP</span><div class="flex-1 h-2 bg-slate-800 rounded-full overflow-hidden"><div id="p1-bar-jump" class="h-full bg-gradient-to-r from-emerald-400 to-teal-500 rounded-full transition-all duration-300" style="width:86%"></div></div></div>
+              <div class="flex items-center gap-2"><span class="w-16 text-amber-200">TURBO</span><div class="flex-1 h-2 bg-slate-800 rounded-full overflow-hidden"><div id="p1-bar-stamina" class="h-full bg-gradient-to-r from-amber-400 to-orange-500 rounded-full transition-all duration-300" style="width:88%"></div></div></div>
+              <div class="flex items-center gap-2"><span class="w-16 text-pink-200">STABILITY</span><div class="flex-1 h-2 bg-slate-800 rounded-full overflow-hidden"><div id="p1-bar-boost" class="h-full bg-gradient-to-r from-pink-400 to-rose-500 rounded-full transition-all duration-300" style="width:88%"></div></div></div>
+            </div>
+            <button id="btn-p1-emote" class="mt-2.5 w-full aaa-btn-dark rounded-xl py-1.5 text-xs font-extrabold flex items-center justify-center gap-1.5">
+              <span class="ps-badge ps-square">□</span> TEST POSE / JUMP
+            </button>
+          </div>
+
+          <!-- P2 Stat Card -->
+          <div id="p2-stat-panel" class="glass-panel rounded-2xl p-3.5 w-full sm:w-64 interactive hidden-screen">
+            <div class="flex items-center justify-between mb-1">
+              <span class="px-2 py-0.5 rounded-full bg-pink-500/30 border border-pink-400 text-pink-200 text-[10px] font-black">PLAYER 2</span>
+              <span id="p2-role-tag" class="text-[11px] font-bold text-amber-300">TOP SPEED</span>
+            </div>
+            <h3 id="p2-char-name" class="text-xl font-black tracking-wide leading-tight">Joe</h3>
+            <p id="p2-char-desc" class="text-[11px] text-slate-300 mb-2.5">Boy • Crimson Red Speed</p>
+            <div class="space-y-1 text-[11px] font-bold">
+              <div class="flex items-center gap-2"><span class="w-16 text-cyan-200">SPEED</span><div class="flex-1 h-2 bg-slate-800 rounded-full overflow-hidden"><div id="p2-bar-speed" class="h-full bg-gradient-to-r from-cyan-400 to-blue-500 rounded-full transition-all duration-300" style="width:96%"></div></div></div>
+              <div class="flex items-center gap-2"><span class="w-16 text-emerald-200">JUMP</span><div class="flex-1 h-2 bg-slate-800 rounded-full overflow-hidden"><div id="p2-bar-jump" class="h-full bg-gradient-to-r from-emerald-400 to-teal-500 rounded-full transition-all duration-300" style="width:84%"></div></div></div>
+              <div class="flex items-center gap-2"><span class="w-16 text-amber-200">TURBO</span><div class="flex-1 h-2 bg-slate-800 rounded-full overflow-hidden"><div id="p2-bar-stamina" class="h-full bg-gradient-to-r from-amber-400 to-orange-500 rounded-full transition-all duration-300" style="width:86%"></div></div></div>
+              <div class="flex items-center gap-2"><span class="w-16 text-pink-200">STABILITY</span><div class="flex-1 h-2 bg-slate-800 rounded-full overflow-hidden"><div id="p2-bar-boost" class="h-full bg-gradient-to-r from-pink-400 to-rose-500 rounded-full transition-all duration-300" style="width:82%"></div></div></div>
+            </div>
+            <button id="btn-p2-emote" class="mt-2.5 w-full aaa-btn-dark rounded-xl py-1.5 text-xs font-extrabold flex items-center justify-center gap-1.5">
+              <span class="ps-badge ps-square">□</span> P2 TEST POSE
+            </button>
+          </div>
+        </div>
+      </div>
     </div>
   </div>
 
@@ -287,12 +301,10 @@
 
   <!-- ==================== 4. IN-RACE HUD ==================== -->
   <div id="screen-hud" class="ui-layer hidden-screen">
-    <!-- Center Countdown / Event Banner -->
     <div id="race-countdown" class="fixed inset-0 flex items-center justify-center pointer-events-none z-20 hidden-screen">
       <div id="countdown-text" class="text-8xl sm:text-9xl font-black italic title-glow text-amber-300 countdown-pop">3</div>
     </div>
 
-    <!-- Top Center Course Info -->
     <div class="fixed top-3 left-1/2 -translate-x-1/2 glass-panel rounded-full px-4 sm:px-5 py-1.5 flex items-center gap-3 text-xs sm:text-sm font-extrabold">
       <span id="hud-course-name" class="text-amber-300 uppercase tracking-wider truncate max-w-[160px] sm:max-w-none">SUNLIT MEADOW DASH</span>
       <span class="text-slate-400">|</span>
@@ -300,7 +312,7 @@
       <button id="btn-hud-pause" class="interactive ml-1 px-2.5 py-0.5 rounded-full bg-white/15 hover:bg-white/25 text-xs">⏸ PAUSE</button>
     </div>
 
-    <!-- P1 HUD (Bottom Left) -->
+    <!-- P1 HUD -->
     <div id="hud-p1" class="fixed bottom-4 left-4 glass-panel rounded-2xl p-3.5 w-64 sm:w-72">
       <div class="flex items-center justify-between mb-1">
         <div class="flex items-center gap-2">
@@ -308,7 +320,7 @@
           <span id="hud-p1-name" class="font-black text-base">T.Koi</span>
           <span id="hud-p1-stars" class="text-xs font-black text-amber-300 ml-1">⭐ 0</span>
         </div>
-        <div id="hud-p1-rank" class="text-2xl font-black italic text-amber-300 leading-none">1st/7</div>
+        <div id="hud-p1-rank" class="text-2xl font-black italic text-amber-300 leading-none">1st/19</div>
       </div>
       <div class="flex items-center justify-between text-[11px] font-bold mb-1">
         <span id="hud-p1-powerup" class="text-emerald-300">⚡ READY</span>
@@ -326,7 +338,7 @@
       </div>
     </div>
 
-    <!-- P2 HUD (Bottom Right - Visible in 2P Mode) -->
+    <!-- P2 HUD -->
     <div id="hud-p2" class="fixed bottom-4 right-4 glass-panel rounded-2xl p-3.5 w-64 sm:w-72 hidden-screen">
       <div class="flex items-center justify-between mb-1">
         <div class="flex items-center gap-2">
@@ -334,7 +346,7 @@
           <span id="hud-p2-name" class="font-black text-base">Joe</span>
           <span id="hud-p2-stars" class="text-xs font-black text-amber-300 ml-1">⭐ 0</span>
         </div>
-        <div id="hud-p2-rank" class="text-2xl font-black italic text-amber-300 leading-none">2nd/7</div>
+        <div id="hud-p2-rank" class="text-2xl font-black italic text-amber-300 leading-none">2nd/19</div>
       </div>
       <div class="flex items-center justify-between text-[11px] font-bold mb-1">
         <span id="hud-p2-powerup" class="text-pink-300">⚡ READY</span>
@@ -352,9 +364,8 @@
       </div>
     </div>
 
-    <!-- On-Screen Touch Controls Overlay (Toggleable for iPad/Mobile) -->
+    <!-- On-Screen Touch Controls -->
     <div id="touch-controls" class="fixed inset-x-0 bottom-36 sm:bottom-28 px-5 flex items-end justify-between pointer-events-none hidden-screen">
-      <!-- Left D-Pad -->
       <div class="grid grid-cols-3 gap-1.5 w-36 h-36 interactive">
         <div></div>
         <button id="tc-up" class="glass-panel rounded-xl font-black text-xl active:bg-cyan-500/50">▲</button>
@@ -363,7 +374,6 @@
         <button id="tc-down" class="glass-panel rounded-xl font-black text-xl active:bg-cyan-500/50">▼</button>
         <button id="tc-right" class="glass-panel rounded-xl font-black text-xl active:bg-cyan-500/50">▶</button>
       </div>
-      <!-- Right Action Buttons -->
       <div class="flex items-end gap-2.5 interactive">
         <button id="tc-dive" class="w-16 h-16 rounded-full glass-panel border-2 border-rose-400 font-black text-xs text-rose-200 active:scale-95">DIVE</button>
         <button id="tc-sprint" class="w-16 h-16 rounded-full glass-panel border-2 border-amber-400 font-black text-xs text-amber-200 active:scale-95">TURBO</button>
@@ -394,13 +404,11 @@
     </div>
 
     <div class="flex flex-col md:flex-row items-end justify-between gap-4 interactive">
-      <!-- Results Table (All 7 Athletes) -->
-      <div class="glass-panel rounded-2xl p-4 w-full md:w-[420px] max-h-[52vh] overflow-y-auto">
-        <h3 class="text-xs font-black tracking-widest text-cyan-200 uppercase mb-2">OFFICIAL STANDINGS (7 ATHLETES)</h3>
+      <div class="glass-panel rounded-2xl p-4 w-full md:w-[440px] max-h-[54vh] overflow-y-auto">
+        <h3 id="podium-standings-hdr" class="text-xs font-black tracking-widest text-cyan-200 uppercase mb-2">OFFICIAL STANDINGS</h3>
         <div id="podium-results-list" class="space-y-1.5"></div>
       </div>
 
-      <!-- Actions -->
       <div class="flex flex-wrap gap-3 justify-end">
         <button id="btn-podium-next" class="aaa-btn aaa-btn-gold rounded-2xl px-7 py-3.5 text-base font-black flex items-center gap-2">
           <span class="ps-badge ps-cross">✕</span> <span id="btn-podium-next-txt">RACE AGAIN</span>
@@ -440,17 +448,17 @@
               <li class="flex justify-between"><span>Move</span><span class="font-bold text-white">W A S D</span></li>
               <li class="flex justify-between"><span>Jump / Vault</span><span class="font-bold text-white">SPACE</span></li>
               <li class="flex justify-between"><span>Turbo Sprint</span><span class="font-bold text-white">LEFT SHIFT</span></li>
-              <li class="flex justify-between"><span>Athletic Dive</span><span class="font-bold text-white">E or C</span></li>
-              <li class="flex justify-between"><span>Cheer Emote / Pause</span><span class="font-bold text-white">Q / ESC</span></li>
+              <li class="flex justify-between"><span>Athletic Dive</span><span class="font-bold text-white">E or F</span></li>
+              <li class="flex justify-between"><span>Cheer Emote / Pause</span><span class="font-bold text-white">Q / ESC or P</span></li>
             </ul>
           </div>
           <div class="mb-3">
             <div class="text-xs font-black text-pink-300 uppercase mb-1">Player 2 (2P Split-Screen)</div>
             <ul class="space-y-1 text-slate-200 text-xs">
               <li class="flex justify-between"><span>Move</span><span class="font-bold text-white">ARROW KEYS</span></li>
-              <li class="flex justify-between"><span>Jump / Vault</span><span class="font-bold text-white">RIGHT SHIFT or ENTER</span></li>
-              <li class="flex justify-between"><span>Turbo Sprint</span><span class="font-bold text-white">/ (Slash) or RIGHT CTRL</span></li>
-              <li class="flex justify-between"><span>Athletic Dive</span><span class="font-bold text-white">. (Period)</span></li>
+              <li class="flex justify-between"><span>Jump / Vault</span><span class="font-bold text-white">ENTER or NUMPAD 0</span></li>
+              <li class="flex justify-between"><span>Turbo Sprint</span><span class="font-bold text-white">RIGHT SHIFT</span></li>
+              <li class="flex justify-between"><span>Athletic Dive</span><span class="font-bold text-white">/ (Slash)</span></li>
             </ul>
           </div>
           <div class="text-xs text-emerald-300 font-bold">📱 Tip: Click "TOUCH: OFF" in the top bar for on-screen iPad/Mobile buttons!</div>
@@ -464,138 +472,45 @@
     'use strict';
 
     // =========================================================================
-    // 1. 7 SELECTABLE ARTICULATED 3D CHARACTERS
+    // 1. ALL 19 UNIQUE ARTICULATED 3D ATHLETES
     // =========================================================================
     const CHARACTERS = [
-      {
-        id: 'tkoi', name: 'T.Koi', role: 'BALANCED PRO',
-        desc: 'Adult Man • Royal Blue & Gold Pro Coach',
-        scale: 1.14, shoulderW: 1.18,
-        skin: 0xe6b89c, hair: 0x161922, hairStyle: 'headband',
-        headbandColor: 0xffd23f,
-        primary: 0x1d4ed8, secondary: 0xffd23f, shorts: 0x0f172a, shoe: 0x38bdf8,
-        stats: { speed: 88, jump: 86, stamina: 88, stability: 88 },
-        maxSpeed: 21.8, accel: 36, jumpForce: 15.6, staminaDrain: 22, diveBoost: 15.5, stability: 0.85
-      },
-      {
-        id: 'joe', name: 'Joe', role: 'TOP SPEED',
-        desc: 'Boy • Fiery Red Speed Specialist',
-        scale: 0.90, shoulderW: 0.96,
-        skin: 0xf0c4a0, hair: 0x3b2314, hairStyle: 'cap',
-        capColor: 0xef4444,
-        primary: 0xef4444, secondary: 0xffffff, shorts: 0x1e293b, shoe: 0xff7b00,
-        stats: { speed: 97, jump: 84, stamina: 86, stability: 82 },
-        maxSpeed: 23.2, accel: 40, jumpForce: 15.4, staminaDrain: 24, diveBoost: 16.0, stability: 0.95
-      },
-      {
-        id: 'yuika', name: 'Yuika', role: 'HIGH JUMP',
-        desc: 'Girl • Sakura Pink Twin-Tail Jumper',
-        scale: 0.94, shoulderW: 0.92,
-        skin: 0xf7d2be, hair: 0x3b1f3a, hairStyle: 'twintails',
-        ribbonColor: 0xff4d8d,
-        primary: 0xff5ea8, secondary: 0xffffff, shorts: 0xd946ef, shoe: 0xff85c0,
-        stats: { speed: 87, jump: 97, stamina: 84, stability: 84 },
-        maxSpeed: 21.6, accel: 37, jumpForce: 17.2, staminaDrain: 24, diveBoost: 15.0, stability: 0.92
-      },
-      {
-        id: 'anne', name: 'Anne', role: 'SUPER AGILITY',
-        desc: 'Girl • Emerald & Sunny Yellow Visor',
-        scale: 0.95, shoulderW: 0.94,
-        skin: 0xeec2a4, hair: 0x5c3317, hairStyle: 'bobvisor',
-        visorColor: 0xfacc15,
-        primary: 0x10b981, secondary: 0xfacc15, shorts: 0x0f766e, shoe: 0xfde047,
-        stats: { speed: 91, jump: 88, stamina: 90, stability: 86 },
-        maxSpeed: 22.3, accel: 45, jumpForce: 15.9, staminaDrain: 21, diveBoost: 17.0, stability: 0.88
-      },
-      {
-        id: 'sowa', name: 'Sowa', role: 'TURBO BOOST',
-        desc: 'Boy • Electric Cyan Lightning Sprinter',
-        scale: 0.92, shoulderW: 0.97,
-        skin: 0xf2c8a8, hair: 0x1e293b, hairStyle: 'sweatband',
-        headbandColor: 0x00f5ff,
-        primary: 0x06b6d4, secondary: 0x1e3a8a, shorts: 0x0f172a, shoe: 0x22d3ee,
-        stats: { speed: 93, jump: 85, stamina: 98, stability: 84 },
-        maxSpeed: 22.5, accel: 39, jumpForce: 15.5, staminaDrain: 15, diveBoost: 18.2, stability: 0.90
-      },
-      {
-        id: 'honoka', name: 'Honoka', role: 'AIR CONTROL',
-        desc: 'Girl • Coral-Orange Star Jumper',
-        scale: 0.93, shoulderW: 0.92,
-        skin: 0xf9d5c2, hair: 0x6b3e26, hairStyle: 'starponytail',
-        clipColor: 0xffd84d,
-        primary: 0xfb7185, secondary: 0xfef3c7, shorts: 0xf97316, shoe: 0xfde047,
-        stats: { speed: 88, jump: 96, stamina: 88, stability: 86 },
-        maxSpeed: 21.8, accel: 41, jumpForce: 17.0, staminaDrain: 22, diveBoost: 16.0, stability: 0.88
-      },
-      {
-        id: 'sakito', name: 'Sakito', role: 'IRON STABILITY',
-        desc: 'Boy • Neon-Lime Goggles Street Pro',
-        scale: 0.96, shoulderW: 1.02,
-        skin: 0xe8bc9c, hair: 0x18181b, hairStyle: 'goggles',
-        goggleColor: 0x84cc16,
-        primary: 0x84cc16, secondary: 0x27272a, shorts: 0x18181b, shoe: 0xa3e635,
-        stats: { speed: 89, jump: 87, stamina: 89, stability: 98 },
-        maxSpeed: 22.0, accel: 38, jumpForce: 15.8, staminaDrain: 21, diveBoost: 16.5, stability: 0.48
-      }
+      { id: 'tkoi', name: 'T.Koi', tag: 'Adult Man', role: 'BALANCED PRO', desc: 'Royal Blue & Gold track jacket, visor headband', scale: 1.14, shoulderW: 1.18, skin: 0xe6b89c, hair: 0x161922, hairStyle: 'headband', accColor: 0xffd23f, primary: 0x1d4ed8, secondary: 0xffd23f, shorts: 0x0f172a, shoe: 0x38bdf8, stats: { speed: 88, jump: 86, stamina: 88, stability: 90 }, maxSpeed: 21.9, accel: 37, jumpForce: 15.6, staminaDrain: 21, diveBoost: 15.5, stability: 0.80 },
+      { id: 'joe', name: 'Joe', tag: 'Boy', role: 'TOP SPEED', desc: 'Crimson Red & White speed jersey, lightning sneakers', scale: 0.90, shoulderW: 0.96, skin: 0xf0c4a0, hair: 0x3b2314, hairStyle: 'spiky', accColor: 0xef4444, primary: 0xef4444, secondary: 0xffffff, shorts: 0x1e293b, shoe: 0xff7b00, stats: { speed: 98, jump: 84, stamina: 86, stability: 82 }, maxSpeed: 23.3, accel: 41, jumpForce: 15.4, staminaDrain: 24, diveBoost: 16.0, stability: 0.94 },
+      { id: 'yuika', name: 'Yuika', tag: 'Girl', role: 'HIGH JUMP', desc: 'Magenta-Pink & White outfit, twin tails & ribbons', scale: 0.94, shoulderW: 0.92, skin: 0xf7d2be, hair: 0x3b1f3a, hairStyle: 'twintails', accColor: 0xff4d8d, primary: 0xff5ea8, secondary: 0xffffff, shorts: 0xd946ef, shoe: 0xff85c0, stats: { speed: 87, jump: 97, stamina: 84, stability: 84 }, maxSpeed: 21.6, accel: 37, jumpForce: 17.2, staminaDrain: 24, diveBoost: 15.2, stability: 0.92 },
+      { id: 'anne', name: 'Anne', tag: 'Girl', role: 'SUPER AGILITY', desc: 'Mint Teal & Sunny Yellow, sporty cap visor', scale: 0.95, shoulderW: 0.94, skin: 0xeec2a4, hair: 0x5c3317, hairStyle: 'bobvisor', accColor: 0xfacc15, primary: 0x10b981, secondary: 0xfacc15, shorts: 0x0f766e, shoe: 0xfde047, stats: { speed: 91, jump: 88, stamina: 90, stability: 86 }, maxSpeed: 22.3, accel: 45, jumpForce: 15.9, staminaDrain: 21, diveBoost: 17.0, stability: 0.88 },
+      { id: 'sowa', name: 'Sowa', tag: 'Boy', role: 'TURBO BOOST', desc: 'Electric Cyan & Navy, windswept hair + sweatband', scale: 0.92, shoulderW: 0.97, skin: 0xf2c8a8, hair: 0x1e293b, hairStyle: 'sweatband', accColor: 0xffffff, primary: 0x06b6d4, secondary: 0x1e3a8a, shorts: 0x0f172a, shoe: 0x22d3ee, stats: { speed: 93, jump: 85, stamina: 98, stability: 84 }, maxSpeed: 22.5, accel: 39, jumpForce: 15.5, staminaDrain: 15, diveBoost: 18.2, stability: 0.90 },
+      { id: 'honoka', name: 'Honoka', tag: 'Girl', role: 'AIR CONTROL', desc: 'Coral-Orange & Cream, star emblem & star clip', scale: 0.93, shoulderW: 0.92, skin: 0xf9d5c2, hair: 0x6b3e26, hairStyle: 'starponytail', accColor: 0xffd84d, primary: 0xfb7185, secondary: 0xfef3c7, shorts: 0xf97316, shoe: 0xfde047, stats: { speed: 88, jump: 96, stamina: 88, stability: 86 }, maxSpeed: 21.8, accel: 41, jumpForce: 17.0, staminaDrain: 22, diveBoost: 16.0, stability: 0.88 },
+      { id: 'sakito', name: 'Sakito', tag: 'Boy', role: 'IRON STABILITY', desc: 'Neon-Lime & Charcoal, forehead tech-goggles', scale: 0.96, shoulderW: 1.02, skin: 0xe8bc9c, hair: 0x18181b, hairStyle: 'goggles', accColor: 0x84cc16, primary: 0x84cc16, secondary: 0x27272a, shorts: 0x18181b, shoe: 0xa3e635, stats: { speed: 89, jump: 87, stamina: 89, stability: 98 }, maxSpeed: 22.0, accel: 38, jumpForce: 15.8, staminaDrain: 21, diveBoost: 16.5, stability: 0.48 },
+      { id: 'sora', name: 'Sora', tag: 'Boy', role: 'SKY JUMPER', desc: 'Sky Blue & Cloud White wing jersey, collar scarf', scale: 0.93, shoulderW: 0.96, skin: 0xf3cab0, hair: 0x172554, hairStyle: 'scarf', accColor: 0xe0f2fe, primary: 0x38bdf8, secondary: 0xffffff, shorts: 0x0284c7, shoe: 0x7dd3fc, stats: { speed: 89, jump: 96, stamina: 87, stability: 85 }, maxSpeed: 22.0, accel: 39, jumpForce: 17.1, staminaDrain: 22, diveBoost: 16.2, stability: 0.88 },
+      { id: 'sara', name: 'Sara', tag: 'Girl', role: 'PRISM DASHER', desc: 'Lavender Purple & Silver-White, glowing star band', scale: 0.94, shoulderW: 0.92, skin: 0xf8d4c0, hair: 0x4c1d95, hairStyle: 'starband', accColor: 0xe879f9, primary: 0xa855f7, secondary: 0xf1f5f9, shorts: 0x581c87, shoe: 0xd8b4fe, stats: { speed: 94, jump: 88, stamina: 92, stability: 84 }, maxSpeed: 22.7, accel: 42, jumpForce: 15.8, staminaDrain: 19, diveBoost: 17.5, stability: 0.89 },
+      { id: 'yuto', name: 'Yuto', tag: 'Boy', role: 'BLAZE SPRINTER', desc: 'Fiery Orange & Obsidian, bold spiky hair + bandana', scale: 0.94, shoulderW: 0.99, skin: 0xebbfa0, hair: 0x1c1917, hairStyle: 'headband', accColor: 0xef4444, primary: 0xf97316, secondary: 0x18181b, shorts: 0x18181b, shoe: 0xfb923c, stats: { speed: 96, jump: 85, stamina: 90, stability: 85 }, maxSpeed: 23.0, accel: 40, jumpForce: 15.5, staminaDrain: 20, diveBoost: 16.8, stability: 0.87 },
+      { id: 'ao', name: 'Ao', tag: 'Boy', role: 'TIDAL SURGE', desc: 'Deep Ocean Cobalt & Aqua wave jersey, sport shades', scale: 0.95, shoulderW: 0.98, skin: 0xefc6a8, hair: 0x1e3a8a, hairStyle: 'shades', accColor: 0x22d3ee, primary: 0x2563eb, secondary: 0x22d3ee, shorts: 0x172554, shoe: 0x06b6d4, stats: { speed: 92, jump: 87, stamina: 94, stability: 88 }, maxSpeed: 22.4, accel: 39, jumpForce: 15.7, staminaDrain: 18, diveBoost: 16.6, stability: 0.82 },
+      { id: 'haruaki', name: 'Haruaki', tag: 'Boy', role: 'ALL-ROUNDER ACE', desc: 'Autumn Gold & Forest Green, backwards baseball cap', scale: 0.95, shoulderW: 0.99, skin: 0xedc1a2, hair: 0x6b3e26, hairStyle: 'backcap', accColor: 0x15803d, primary: 0xeab308, secondary: 0x15803d, shorts: 0x14532d, shoe: 0xfacc15, stats: { speed: 90, jump: 90, stamina: 90, stability: 90 }, maxSpeed: 22.1, accel: 39, jumpForce: 16.1, staminaDrain: 20, diveBoost: 16.2, stability: 0.78 },
+      { id: 'kyoma', name: 'Kyoma', tag: 'Boy', role: 'SHADOW STRIKER', desc: 'Crimson-Black & Neon Violet cyber-runner visor', scale: 0.96, shoulderW: 1.00, skin: 0xe9bfa4, hair: 0x0f172a, hairStyle: 'goggles', accColor: 0xc026d3, primary: 0x9f1239, secondary: 0xc026d3, shorts: 0x09090b, shoe: 0xe879f9, stats: { speed: 95, jump: 86, stamina: 91, stability: 87 }, maxSpeed: 22.9, accel: 41, jumpForce: 15.7, staminaDrain: 19, diveBoost: 17.4, stability: 0.84 },
+      { id: 'fumio', name: 'Fumio', tag: 'Boy', role: 'TACTICAL RUNNER', desc: 'Emerald Green & White varsity jersey, round glasses', scale: 0.93, shoulderW: 0.96, skin: 0xf0c7ab, hair: 0x1f2937, hairStyle: 'glasses', accColor: 0xf8fafc, primary: 0x059669, secondary: 0xffffff, shorts: 0x064e3b, shoe: 0x34d399, stats: { speed: 89, jump: 88, stamina: 95, stability: 92 }, maxSpeed: 21.9, accel: 40, jumpForce: 15.9, staminaDrain: 17, diveBoost: 16.0, stability: 0.72 },
+      { id: 'hanami', name: 'Hanami', tag: 'Girl', role: 'BLOSSOM DANCER', desc: 'Sakura Pink & Soft Cream, cherry-blossom ornament', scale: 0.93, shoulderW: 0.91, skin: 0xfad8c6, hair: 0x2d1b2e, hairStyle: 'blossom', accColor: 0xf9a8d4, primary: 0xf472b6, secondary: 0xfef9c3, shorts: 0xdb2777, shoe: 0xfbcfe8, stats: { speed: 90, jump: 94, stamina: 89, stability: 86 }, maxSpeed: 22.1, accel: 42, jumpForce: 16.7, staminaDrain: 21, diveBoost: 16.4, stability: 0.86 },
+      { id: 'himari', name: 'Himari', tag: 'Girl', role: 'SUNBEAM SPRINTER', desc: 'Sunflower Yellow & Tangerine, cheerful twin buns', scale: 0.92, shoulderW: 0.91, skin: 0xf7d0b8, hair: 0x78350f, hairStyle: 'twinbuns', accColor: 0xfacc15, primary: 0xfacc15, secondary: 0xf97316, shorts: 0xea580c, shoe: 0xfde047, stats: { speed: 95, jump: 89, stamina: 91, stability: 85 }, maxSpeed: 22.8, accel: 43, jumpForce: 16.0, staminaDrain: 19, diveBoost: 16.8, stability: 0.87 },
+      { id: 'aisei', name: 'Aisei', tag: 'Boy', role: 'STARLIGHT STRIDER', desc: 'Royal Indigo & Starlight Silver, silver star headband', scale: 0.95, shoulderW: 0.98, skin: 0xeec4a8, hair: 0x1e1b4b, hairStyle: 'starband', accColor: 0xe2e8f0, primary: 0x4f46e5, secondary: 0xe2e8f0, shorts: 0x1e1b4b, shoe: 0x818cf8, stats: { speed: 92, jump: 92, stamina: 93, stability: 86 }, maxSpeed: 22.4, accel: 40, jumpForce: 16.4, staminaDrain: 18, diveBoost: 17.0, stability: 0.85 },
+      { id: 'yayoi', name: 'Yayoi', tag: 'Boy', role: 'BREEZE VAULTER', desc: 'Spring Mint-Green & Turquoise, sporty neck scarf', scale: 0.93, shoulderW: 0.95, skin: 0xf2c9ae, hair: 0x115e59, hairStyle: 'scarf', accColor: 0x2dd4bf, primary: 0x34d399, secondary: 0x0d9488, shorts: 0x134e4a, shoe: 0x5eead4, stats: { speed: 90, jump: 95, stamina: 88, stability: 87 }, maxSpeed: 22.1, accel: 41, jumpForce: 16.9, staminaDrain: 21, diveBoost: 16.3, stability: 0.84 },
+      { id: 'fuki', name: 'Fuki', tag: 'Girl', role: 'SWIFT VALKYRIE', desc: 'Ruby Red & Midnight Navy, high ponytail + red ribbon', scale: 0.94, shoulderW: 0.93, skin: 0xf6cfba, hair: 0x171717, hairStyle: 'starponytail', accColor: 0xe11d48, primary: 0xe11d48, secondary: 0x1e293b, shorts: 0x0f172a, shoe: 0xf43f5e, stats: { speed: 94, jump: 91, stamina: 90, stability: 91 }, maxSpeed: 22.7, accel: 42, jumpForce: 16.3, staminaDrain: 20, diveBoost: 17.2, stability: 0.76 }
     ];
 
     // =========================================================================
     // 2. 6 ADVENTURE LEVELS (EASY -> ALMOST IMPOSSIBLE) + GRAND CHAMPIONSHIP
     // =========================================================================
     const COURSES = [
-      {
-        id: 'meadow', name: 'SUNLIT MEADOW DASH',
-        diffLabel: 'EASY ★☆☆☆☆', diffColor: 'bg-emerald-500 text-slate-950',
-        theme: 'meadow', length: 300, tempo: 185,
-        badge: '🌼', accent: 'from-emerald-400 to-lime-500',
-        desc: 'Lush green hills, wildflowers, wide track, low hurdles, giant bounce pads & golden stars!'
-      },
-      {
-        id: 'bay', name: 'EMERALD BAY SPRINT',
-        diffLabel: 'NORMAL ★★☆☆☆', diffColor: 'bg-cyan-400 text-slate-950',
-        theme: 'bay', length: 340, tempo: 170,
-        badge: '🌴', accent: 'from-cyan-400 to-teal-500',
-        desc: 'Sparkling turquoise ocean, palm trees, water-geyser trampolines, moving ferry pads & twin hurdles.'
-      },
-      {
-        id: 'canyon', name: 'SUNLIT CANYON RUN',
-        diffLabel: 'MEDIUM ★★★☆☆', diffColor: 'bg-amber-400 text-slate-950',
-        theme: 'canyon', length: 360, tempo: 160,
-        badge: '🏜️', accent: 'from-amber-400 to-orange-500',
-        desc: 'Red-rock mesas, canyon river, spinning log sweepers, springboard chasms & rolling boulders!'
-      },
-      {
-        id: 'temple', name: 'SKY TEMPLE GAUNTLET',
-        diffLabel: 'HARD ★★★★☆', diffColor: 'bg-purple-400 text-slate-950',
-        theme: 'temple', length: 380, tempo: 148,
-        badge: '⛩️', accent: 'from-fuchsia-400 to-indigo-500',
-        desc: 'Floating golden ruins, synchronized sky-bridges, double sweepers, pendulum hammers & vanishing tiles.'
-      },
-      {
-        id: 'volcano', name: 'NEON VOLCANO PEAK',
-        diffLabel: 'VERY HARD ★★★★★', diffColor: 'bg-orange-500 text-white',
-        theme: 'volcano', length: 400, tempo: 136,
-        badge: '🌋', accent: 'from-orange-500 to-rose-600',
-        desc: 'Glowing neon lava rivers, crystal bridges, magma geysers, triple sweepers, zig-zag beams & meteors!'
-      },
-      {
-        id: 'celestial', name: 'CELESTIAL CHAOS CITADEL',
-        diffLabel: 'ALMOST IMPOSSIBLE ☠️', diffColor: 'bg-rose-600 text-white animate-pulse',
-        theme: 'celestial', length: 430, tempo: 122,
-        badge: '🌌', accent: 'from-pink-500 via-purple-600 to-cyan-500',
-        desc: 'Aurora starlight fortress! Precision islands, conveyor lanes, dual sweepers, vanishing glass, pendulums & wind gusts!'
-      },
-      {
-        id: 'championship', name: 'GRAND CHAMPIONSHIP',
-        diffLabel: '6-EVENT CUP 🏆', diffColor: 'bg-yellow-300 text-slate-950',
-        theme: 'cup', length: 0, tempo: 160,
-        badge: '🏆', accent: 'from-yellow-300 via-amber-400 to-orange-500',
-        desc: 'Compete across all 6 levels from Easy to Almost Impossible for total Championship Trophy Points!'
-      }
+      { id: 'meadow', name: 'SUNLIT MEADOW DASH', diffLabel: 'EASY ★☆☆☆☆', diffColor: 'bg-emerald-500 text-slate-950', length: 300, tempo: 185, badge: '🌼', accent: 'from-emerald-400 to-lime-500', desc: 'Lush green hills, wildflowers, wide track, friendly springboards, low hurdles & golden star trails!' },
+      { id: 'bay', name: 'EMERALD BAY SPRINT', diffLabel: 'NORMAL ★★☆☆☆', diffColor: 'bg-cyan-400 text-slate-950', length: 340, tempo: 170, badge: '🌴', accent: 'from-cyan-400 to-teal-500', desc: 'Turquoise ocean vista, palm trees, boardwalk bridges, turbo rings, moving platforms & sweepers.' },
+      { id: 'canyon', name: 'SUNLIT CANYON RUN', diffLabel: 'MEDIUM ★★★☆☆', diffColor: 'bg-amber-400 text-slate-950', length: 360, tempo: 160, badge: '🏜️', accent: 'from-amber-400 to-orange-500', desc: 'Golden-orange mesas, canyon chasms, suspension sky-bridges, rolling boulders & rotating sweepers!' },
+      { id: 'temple', name: 'SKY TEMPLE GAUNTLET', diffLabel: 'HARD ★★★★☆', diffColor: 'bg-purple-400 text-slate-950', length: 380, tempo: 148, badge: '⛩️', accent: 'from-fuchsia-400 to-indigo-500', desc: 'Cloud-top golden ruins, moving sky-bridges, swinging pendulum hammers & vanishing energy tiles.' },
+      { id: 'volcano', name: 'NEON VOLCANO PEAK', diffLabel: 'VERY HARD ★★★★★', diffColor: 'bg-orange-500 text-white', length: 400, tempo: 136, badge: '🌋', accent: 'from-orange-500 to-rose-600', desc: 'Twilight volcano sky, glowing magma rivers, obsidian zig-zag bridges, triple sweepers & boulders!' },
+      { id: 'celestial', name: 'CELESTIAL CHAOS CITADEL', diffLabel: 'ALMOST IMPOSSIBLE ☠️', diffColor: 'bg-rose-600 text-white animate-pulse', length: 430, tempo: 122, badge: '🌌', accent: 'from-pink-500 via-purple-600 to-cyan-500', desc: 'Cosmic aurora fortress! Conveyor lanes, wind-gust push zones, vanishing glass, pendulums & dual sweepers!' },
+      { id: 'championship', name: 'GRAND CHAMPIONSHIP', diffLabel: '6-EVENT CUP 🏆', diffColor: 'bg-yellow-300 text-slate-950', length: 0, tempo: 160, badge: '🏆', accent: 'from-yellow-300 via-amber-400 to-orange-500', desc: 'Compete across all 6 levels from Easy to Almost Impossible for cumulative Championship Trophy Points!' }
     ];
 
     // =========================================================================
-    // 3. WEB AUDIO API PROCEDURAL SOUNDTRACK (DYNAMIC TEMPO) & SFX
+    // 3. WEB AUDIO API PROCEDURAL SOUNDTRACK & SFX
     // =========================================================================
     const AudioEngine = {
       ctx: null, muted: false, musicPlaying: false, musicTimer: null, step: 0, currentTempo: 170,
@@ -631,32 +546,13 @@
       sfxDive() { this.init(); this.playTone(440, 0.18, 'sawtooth', 0.08, 140); },
       sfxSpring() { this.init(); this.playTone(210, 0.34, 'sine', 0.18, 920); },
       sfxStar() { this.init(); this.playTone(880, 0.09, 'sine', 0.12, 1320); },
-      sfxPowerup() {
-        this.init();
-        this.playTone(587, 0.1, 'triangle', 0.14, 880);
-        setTimeout(() => this.playTone(880, 0.18, 'triangle', 0.15, 1174), 80);
-      },
-      sfxBoost() {
-        this.init();
-        this.playTone(523.25, 0.12, 'triangle', 0.14, 783.99);
-        setTimeout(() => this.playTone(783.99, 0.18, 'triangle', 0.14, 1046.5), 70);
-      },
-      sfxCheckpoint() {
-        this.init();
-        this.playTone(659.25, 0.12, 'sine', 0.13);
-        setTimeout(() => this.playTone(880, 0.22, 'sine', 0.15), 90);
-      },
+      sfxPowerup() { this.init(); this.playTone(587, 0.1, 'triangle', 0.14, 880); setTimeout(() => this.playTone(880, 0.18, 'triangle', 0.15, 1174), 80); },
+      sfxBoost() { this.init(); this.playTone(523.25, 0.12, 'triangle', 0.14, 783.99); setTimeout(() => this.playTone(783.99, 0.18, 'triangle', 0.14, 1046.5), 70); },
+      sfxCheckpoint() { this.init(); this.playTone(659.25, 0.12, 'sine', 0.13); setTimeout(() => this.playTone(880, 0.22, 'sine', 0.15), 90); },
       sfxShieldBreak() { this.init(); this.playTone(720, 0.2, 'sawtooth', 0.12, 320); },
       sfxBonk() { this.init(); this.playTone(165, 0.22, 'square', 0.14, 60); },
-      sfxCountdown(go) {
-        this.init();
-        if (go) this.playTone(880, 0.35, 'triangle', 0.2, 1174);
-        else this.playTone(440, 0.18, 'triangle', 0.16);
-      },
-      sfxVictory() {
-        this.init();
-        [523.25, 659.25, 783.99, 1046.5, 1318.5].forEach((n, i) => setTimeout(() => this.playTone(n, 0.26, 'triangle', 0.15), i * 100));
-      },
+      sfxCountdown(go) { this.init(); if (go) this.playTone(880, 0.35, 'triangle', 0.2, 1174); else this.playTone(440, 0.18, 'triangle', 0.16); },
+      sfxVictory() { this.init(); [523.25, 659.25, 783.99, 1046.5, 1318.5].forEach((n, i) => setTimeout(() => this.playTone(n, 0.26, 'triangle', 0.15), i * 100)); },
       sfxClick() { this.init(); this.playTone(640, 0.06, 'sine', 0.08, 840); },
       startMusic(tempoMs = 165) {
         this.currentTempo = tempoMs;
@@ -675,10 +571,10 @@
         this.musicTimer = setInterval(() => {
           if (this.muted || !this.ctx || this.ctx.state !== 'running') return;
           const idx = this.step % melody.length;
-          if (melody[idx] > 0) this.playTone(melody[idx], 0.12, intense ? 'sawtooth' : 'triangle', intense ? 0.032 : 0.042);
-          this.playTone(bass[idx], 0.14, 'sine', 0.055);
-          if (idx % 4 === 0) this.playTone(95, 0.08, 'sine', 0.08, 40);
-          if (idx % 4 === 2) this.playTone(290, 0.05, 'square', 0.024, 120);
+          if (melody[idx] > 0) this.playTone(melody[idx], 0.12, intense ? 'sawtooth' : 'triangle', intense ? 0.03 : 0.04);
+          this.playTone(bass[idx], 0.14, 'sine', 0.052);
+          if (idx % 4 === 0) this.playTone(95, 0.08, 'sine', 0.075, 40);
+          if (idx % 4 === 2) this.playTone(290, 0.05, 'square', 0.022, 120);
           this.step++;
         }, tempoMs);
       },
@@ -689,15 +585,35 @@
     };
 
     // =========================================================================
-    // 4. PROCEDURAL CANVAS TEXTURES
+    // 4. PROCEDURAL TEXTURES & SHARED GEOMETRIES (60 FPS FOR 19 RACERS!)
     // =========================================================================
     const Textures = {};
-    function createProceduralTextures() {
+    const SharedGeo = {};
+
+    function createSharedResources() {
+      // Shared base geometries reused across all 19 characters for ultra-fast rendering
+      SharedGeo.chest = new THREE.BoxGeometry(0.56, 0.62, 0.32);
+      SharedGeo.stripe = new THREE.BoxGeometry(0.58, 0.14, 0.34);
+      SharedGeo.hips = new THREE.BoxGeometry(0.54, 0.24, 0.33);
+      SharedGeo.head = new THREE.SphereGeometry(0.26, 14, 14);
+      SharedGeo.eye = new THREE.SphereGeometry(0.036, 6, 6);
+      SharedGeo.arm = new THREE.CylinderGeometry(0.085, 0.075, 0.48, 8);
+      SharedGeo.sleeve = new THREE.CylinderGeometry(0.10, 0.095, 0.18, 8);
+      SharedGeo.hand = new THREE.SphereGeometry(0.08, 6, 6);
+      SharedGeo.thigh = new THREE.CylinderGeometry(0.11, 0.09, 0.56, 8);
+      SharedGeo.shortLeg = new THREE.CylinderGeometry(0.125, 0.12, 0.24, 8);
+      SharedGeo.shoe = new THREE.BoxGeometry(0.18, 0.14, 0.34);
+      SharedGeo.sole = new THREE.BoxGeometry(0.19, 0.05, 0.36);
+      SharedGeo.shadowDisc = new THREE.CircleGeometry(0.58, 16);
+      SharedGeo.shield = new THREE.SphereGeometry(1.12, 14, 14);
+      SharedGeo.hairDome = new THREE.SphereGeometry(0.275, 12, 10, 0, Math.PI*2, 0, Math.PI*0.62);
+      SharedGeo.particle = new THREE.BoxGeometry(0.2, 0.2, 0.2);
+
       function makeTrackTex(baseCol, stripeCol) {
         const c = document.createElement('canvas'); c.width = 512; c.height = 512;
         const g = c.getContext('2d');
         g.fillStyle = baseCol; g.fillRect(0, 0, 512, 512);
-        for (let i = 0; i < 2000; i++) {
+        for (let i = 0; i < 1600; i++) {
           g.fillStyle = Math.random() > 0.5 ? 'rgba(255,255,255,0.06)' : 'rgba(0,0,0,0.06)';
           g.fillRect(Math.random()*512, Math.random()*512, 3, 3);
         }
@@ -719,7 +635,7 @@
         const c = document.createElement('canvas'); c.width = 256; c.height = 256;
         const g = c.getContext('2d');
         g.fillStyle = '#34b249'; g.fillRect(0, 0, 256, 256);
-        for (let i = 0; i < 1400; i++) {
+        for (let i = 0; i < 1200; i++) {
           g.fillStyle = Math.random() > 0.5 ? '#4ade80' : '#228b36';
           g.fillRect(Math.random()*256, Math.random()*256, 4, 8);
         }
@@ -732,11 +648,10 @@
       {
         const c = document.createElement('canvas'); c.width = 256; c.height = 128;
         const g = c.getContext('2d');
-        const sq = 32;
         for (let y = 0; y < 4; y++) {
           for (let x = 0; x < 8; x++) {
             g.fillStyle = (x + y) % 2 === 0 ? '#ffffff' : '#111827';
-            g.fillRect(x * sq, y * sq, sq, sq);
+            g.fillRect(x * 32, y * 32, 32, 32);
           }
         }
         Textures.checker = new THREE.CanvasTexture(c);
@@ -767,13 +682,12 @@
         Textures.hurdle = new THREE.CanvasTexture(c);
       }
 
-      // Water / Lava
       function makeLiquid(bg, streak) {
         const c = document.createElement('canvas'); c.width = 256; c.height = 256;
         const g = c.getContext('2d');
         g.fillStyle = bg; g.fillRect(0, 0, 256, 256);
         g.fillStyle = streak;
-        for (let i = 0; i < 65; i++) g.fillRect(Math.random()*256, Math.random()*256, 28 + Math.random()*34, 5);
+        for (let i = 0; i < 60; i++) g.fillRect(Math.random()*256, Math.random()*256, 28 + Math.random()*34, 5);
         const t = new THREE.CanvasTexture(c);
         t.wrapS = THREE.RepeatWrapping; t.wrapT = THREE.RepeatWrapping;
         t.repeat.set(14, 14);
@@ -786,7 +700,7 @@
     function createNameplateSprite(name, accentColor) {
       const c = document.createElement('canvas'); c.width = 256; c.height = 72;
       const g = c.getContext('2d');
-      g.fillStyle = 'rgba(10, 22, 46, 0.84)';
+      g.fillStyle = 'rgba(10, 22, 46, 0.85)';
       g.beginPath(); g.roundRect(14, 10, 228, 52, 26); g.fill();
       g.strokeStyle = accentColor; g.lineWidth = 5; g.stroke();
       g.fillStyle = '#ffffff';
@@ -795,12 +709,12 @@
       g.fillText(name, 128, 37);
       const tex = new THREE.CanvasTexture(c);
       const sprite = new THREE.Sprite(new THREE.SpriteMaterial({ map: tex, transparent: true, depthTest: false }));
-      sprite.scale.set(2.3, 0.65, 1);
+      sprite.scale.set(2.2, 0.62, 1);
       return sprite;
     }
 
     // =========================================================================
-    // 5. ARTICULATED 3D CHARACTER BUILDER (ALL 7 ATHLETES)
+    // 5. ARTICULATED 3D CHARACTER BUILDER (ALL 19 ATHLETES + CONTACT SHADOW)
     // =========================================================================
     function buildCharacterMesh(charDef, withNameplate = true) {
       const root = new THREE.Group();
@@ -813,150 +727,168 @@
       const matShorts = new THREE.MeshStandardMaterial({ color: charDef.shorts, roughness: 0.5 });
       const matShoe = new THREE.MeshStandardMaterial({ color: charDef.shoe, roughness: 0.35 });
       const matHair = new THREE.MeshStandardMaterial({ color: charDef.hair, roughness: 0.6 });
+      const matAcc = new THREE.MeshStandardMaterial({ color: charDef.accColor, roughness: 0.3 });
       const matWhite = new THREE.MeshStandardMaterial({ color: 0xffffff, roughness: 0.4 });
       const matDark = new THREE.MeshStandardMaterial({ color: 0x111827, roughness: 0.3 });
 
+      // Crisp dark contact-shadow disc under runner (fast & clean for 19 racers)
+      const shadowDisc = new THREE.Mesh(
+        SharedGeo.shadowDisc,
+        new THREE.MeshBasicMaterial({ color: 0x000000, transparent: true, opacity: 0.32, depthWrite: false })
+      );
+      shadowDisc.rotation.x = -Math.PI / 2;
+      shadowDisc.position.y = 0.04;
+      root.add(shadowDisc);
+
+      const rig = new THREE.Group();
+      rig.scale.set(s, s, s);
+      root.add(rig);
+
       const pelvis = new THREE.Group();
-      pelvis.position.y = 0.92 * s;
-      root.add(pelvis);
+      pelvis.position.y = 0.92;
+      rig.add(pelvis);
 
       const torso = new THREE.Group();
       pelvis.add(torso);
-      const chest = new THREE.Mesh(new THREE.BoxGeometry(0.56 * sw * s, 0.62 * s, 0.32 * s), matPrimary);
-      chest.position.y = 0.34 * s; chest.castShadow = true;
+      const chest = new THREE.Mesh(SharedGeo.chest, matPrimary);
+      chest.scale.x = sw; chest.position.y = 0.34;
       torso.add(chest);
 
-      const stripe = new THREE.Mesh(new THREE.BoxGeometry(0.58 * sw * s, 0.14 * s, 0.34 * s), matSecondary);
-      stripe.position.y = 0.42 * s;
+      const stripe = new THREE.Mesh(SharedGeo.stripe, matSecondary);
+      stripe.scale.x = sw; stripe.position.y = 0.42;
       torso.add(stripe);
 
-      // Honoka star emblem on chest
-      if (charDef.id === 'honoka') {
-        const star = new THREE.Mesh(new THREE.OctahedronGeometry(0.11 * s, 0), new THREE.MeshStandardMaterial({ color: 0xffd84d, emissive: 0xf59e0b, emissiveIntensity: 0.4 }));
-        star.position.set(0, 0.42 * s, 0.19 * s);
+      if (charDef.id === 'honoka' || charDef.id === 'aisei') {
+        const star = new THREE.Mesh(new THREE.OctahedronGeometry(0.11, 0), new THREE.MeshStandardMaterial({ color: 0xffd84d, emissive: 0xf59e0b, emissiveIntensity: 0.4 }));
+        star.position.set(0, 0.42, 0.19);
         torso.add(star);
       }
 
-      const hips = new THREE.Mesh(new THREE.BoxGeometry(0.54 * sw * s, 0.24 * s, 0.33 * s), matShorts);
-      hips.position.y = -0.02 * s; hips.castShadow = true;
+      if (charDef.hairStyle === 'scarf') {
+        const scarf = new THREE.Mesh(new THREE.TorusGeometry(0.24, 0.06, 8, 16), matAcc);
+        scarf.rotation.x = Math.PI / 2; scarf.position.y = 0.64;
+        torso.add(scarf);
+        const tail = new THREE.Mesh(new THREE.BoxGeometry(0.14, 0.36, 0.06), matAcc);
+        tail.position.set(0.12, 0.5, -0.22); tail.rotation.x = 0.35;
+        torso.add(tail);
+      }
+
+      const hips = new THREE.Mesh(SharedGeo.hips, matShorts);
+      hips.scale.x = sw; hips.position.y = -0.02;
       pelvis.add(hips);
 
       const head = new THREE.Group();
-      head.position.y = 0.72 * s;
+      head.position.y = 0.72;
       torso.add(head);
 
-      const headMesh = new THREE.Mesh(new THREE.SphereGeometry(0.26 * s, 16, 16), matSkin);
-      headMesh.position.y = 0.18 * s; headMesh.castShadow = true;
+      const headMesh = new THREE.Mesh(SharedGeo.head, matSkin);
+      headMesh.position.y = 0.18;
       head.add(headMesh);
 
-      const eyeL = new THREE.Mesh(new THREE.SphereGeometry(0.036 * s, 8, 8), matDark);
-      eyeL.position.set(-0.09 * s, 0.21 * s, 0.22 * s);
-      const eyeR = eyeL.clone(); eyeR.position.x = 0.09 * s;
+      const eyeL = new THREE.Mesh(SharedGeo.eye, matDark);
+      eyeL.position.set(-0.09, 0.21, 0.22);
+      const eyeR = eyeL.clone(); eyeR.position.x = 0.09;
       head.add(eyeL, eyeR);
 
-      const smile = new THREE.Mesh(new THREE.TorusGeometry(0.055 * s, 0.014 * s, 6, 12, Math.PI), matDark);
-      smile.position.set(0, 0.13 * s, 0.23 * s); smile.rotation.z = Math.PI;
-      head.add(smile);
+      const hairCap = new THREE.Mesh(SharedGeo.hairDome, matHair);
+      hairCap.position.y = 0.20;
+      head.add(hairCap);
 
-      // Distinct Hair & Headgear for all 7 Characters
+      // Distinct Hairstyle / Headgear / Accessories
       let ponytail = null;
-      if (charDef.hairStyle === 'headband' || charDef.hairStyle === 'sweatband') {
-        const hairTop = new THREE.Mesh(new THREE.SphereGeometry(0.275 * s, 14, 12, 0, Math.PI*2, 0, Math.PI*0.6), matHair);
-        hairTop.position.y = 0.21 * s; head.add(hairTop);
-        const band = new THREE.Mesh(new THREE.TorusGeometry(0.265 * s, 0.034 * s, 8, 20), new THREE.MeshStandardMaterial({ color: charDef.headbandColor, roughness: 0.3 }));
-        band.position.y = 0.27 * s; band.rotation.x = Math.PI / 2; head.add(band);
-        if (charDef.hairStyle === 'sweatband') {
-          // Windswept spikes for Sowa
+      const hs = charDef.hairStyle;
+      if (hs === 'headband' || hs === 'sweatband' || hs === 'starband') {
+        const band = new THREE.Mesh(new THREE.TorusGeometry(0.265, 0.034, 8, 18), matAcc);
+        band.position.y = 0.27; band.rotation.x = Math.PI / 2; head.add(band);
+        if (hs === 'sweatband') {
           for (let i = -1; i <= 1; i++) {
-            const spike = new THREE.Mesh(new THREE.ConeGeometry(0.08 * s, 0.24 * s, 6), matHair);
-            spike.position.set(i * 0.12 * s, 0.44 * s, -0.05 * s);
-            spike.rotation.x = -0.35;
-            head.add(spike);
+            const sp = new THREE.Mesh(new THREE.ConeGeometry(0.08, 0.24, 5), matHair);
+            sp.position.set(i * 0.12, 0.44, -0.05); sp.rotation.x = -0.35; head.add(sp);
           }
         }
-      } else if (charDef.hairStyle === 'cap') {
-        const capMat = new THREE.MeshStandardMaterial({ color: charDef.capColor, roughness: 0.4 });
-        const capDome = new THREE.Mesh(new THREE.SphereGeometry(0.28 * s, 14, 10, 0, Math.PI*2, 0, Math.PI*0.52), capMat);
-        capDome.position.y = 0.23 * s; head.add(capDome);
-        const brim = new THREE.Mesh(new THREE.BoxGeometry(0.32 * s, 0.04 * s, 0.24 * s), capMat);
-        brim.position.set(0, 0.25 * s, 0.24 * s); head.add(brim);
-      } else if (charDef.hairStyle === 'twintails') {
-        const hairCap = new THREE.Mesh(new THREE.SphereGeometry(0.275 * s, 14, 12, 0, Math.PI*2, 0, Math.PI*0.62), matHair);
-        hairCap.position.y = 0.2 * s; head.add(hairCap);
-        const ribMat = new THREE.MeshStandardMaterial({ color: charDef.ribbonColor });
+        if (hs === 'starband') {
+          const st = new THREE.Mesh(new THREE.OctahedronGeometry(0.08, 0), matAcc);
+          st.position.set(0, 0.34, 0.24); head.add(st);
+        }
+      } else if (hs === 'spiky') {
+        for (let i = -1; i <= 1; i++) {
+          const sp = new THREE.Mesh(new THREE.ConeGeometry(0.09, 0.26, 5), matHair);
+          sp.position.set(i * 0.13, 0.43, 0.02); sp.rotation.z = -i * 0.25; head.add(sp);
+        }
+      } else if (hs === 'backcap') {
+        const capDome = new THREE.Mesh(SharedGeo.hairDome, matAcc);
+        capDome.scale.setScalar(1.04); capDome.position.y = 0.23; head.add(capDome);
+        const brim = new THREE.Mesh(new THREE.BoxGeometry(0.32, 0.04, 0.24), matAcc);
+        brim.position.set(0, 0.25, -0.24); head.add(brim);
+      } else if (hs === 'twintails') {
         [-1, 1].forEach(side => {
-          const tail = new THREE.Mesh(new THREE.ConeGeometry(0.095 * s, 0.42 * s, 8), matHair);
-          tail.position.set(side * 0.3 * s, 0.16 * s, -0.06 * s);
-          tail.rotation.z = side * 0.45;
-          head.add(tail);
-          const rib = new THREE.Mesh(new THREE.SphereGeometry(0.065 * s, 8, 8), ribMat);
-          rib.position.set(side * 0.25 * s, 0.3 * s, -0.04 * s);
-          head.add(rib);
+          const tail = new THREE.Mesh(new THREE.ConeGeometry(0.095, 0.42, 7), matHair);
+          tail.position.set(side * 0.3, 0.16, -0.06); tail.rotation.z = side * 0.45; head.add(tail);
+          const rib = new THREE.Mesh(new THREE.SphereGeometry(0.065, 7, 7), matAcc);
+          rib.position.set(side * 0.25, 0.3, -0.04); head.add(rib);
         });
-      } else if (charDef.hairStyle === 'bobvisor') {
-        const hairCap = new THREE.Mesh(new THREE.SphereGeometry(0.28 * s, 14, 12, 0, Math.PI*2, 0, Math.PI*0.68), matHair);
-        hairCap.position.y = 0.19 * s; head.add(hairCap);
-        const visor = new THREE.Mesh(new THREE.BoxGeometry(0.38 * s, 0.04 * s, 0.24 * s), new THREE.MeshStandardMaterial({ color: charDef.visorColor }));
-        visor.position.set(0, 0.29 * s, 0.21 * s); head.add(visor);
-      } else if (charDef.hairStyle === 'starponytail') {
-        const hairCap = new THREE.Mesh(new THREE.SphereGeometry(0.275 * s, 14, 12, 0, Math.PI*2, 0, Math.PI*0.62), matHair);
-        hairCap.position.y = 0.2 * s; head.add(hairCap);
-        ponytail = new THREE.Mesh(new THREE.ConeGeometry(0.11 * s, 0.46 * s, 10), matHair);
-        ponytail.position.set(0, 0.28 * s, -0.3 * s); ponytail.rotation.x = -0.8; head.add(ponytail);
-        const clip = new THREE.Mesh(new THREE.OctahedronGeometry(0.08 * s, 0), new THREE.MeshStandardMaterial({ color: charDef.clipColor, emissive: 0xf59e0b, emissiveIntensity: 0.4 }));
-        clip.position.set(0.18 * s, 0.34 * s, 0.12 * s); head.add(clip);
-      } else if (charDef.hairStyle === 'goggles') {
-        const hairCap = new THREE.Mesh(new THREE.SphereGeometry(0.28 * s, 14, 12, 0, Math.PI*2, 0, Math.PI*0.6), matHair);
-        hairCap.position.y = 0.21 * s; head.add(hairCap);
-        const gMat = new THREE.MeshStandardMaterial({ color: charDef.goggleColor, emissive: 0x65a30d, emissiveIntensity: 0.35, roughness: 0.2 });
-        const gL = new THREE.Mesh(new THREE.CylinderGeometry(0.085 * s, 0.085 * s, 0.06 * s, 12), gMat);
-        gL.rotation.x = Math.PI / 2; gL.position.set(-0.1 * s, 0.32 * s, 0.23 * s);
-        const gR = gL.clone(); gR.position.x = 0.1 * s;
-        head.add(gL, gR);
+      } else if (hs === 'twinbuns') {
+        [-1, 1].forEach(side => {
+          const bun = new THREE.Mesh(new THREE.SphereGeometry(0.11, 8, 8), matHair);
+          bun.position.set(side * 0.24, 0.38, -0.04); head.add(bun);
+          const clip = new THREE.Mesh(new THREE.SphereGeometry(0.055, 7, 7), matAcc);
+          clip.position.set(side * 0.28, 0.38, 0.05); head.add(clip);
+        });
+      } else if (hs === 'bobvisor') {
+        const visor = new THREE.Mesh(new THREE.BoxGeometry(0.38, 0.04, 0.24), matAcc);
+        visor.position.set(0, 0.29, 0.21); head.add(visor);
+      } else if (hs === 'starponytail') {
+        ponytail = new THREE.Mesh(new THREE.ConeGeometry(0.11, 0.46, 8), matHair);
+        ponytail.position.set(0, 0.28, -0.3); ponytail.rotation.x = -0.8; head.add(ponytail);
+        const clip = new THREE.Mesh(new THREE.OctahedronGeometry(0.08, 0), matAcc);
+        clip.position.set(0.18, 0.34, 0.12); head.add(clip);
+      } else if (hs === 'blossom') {
+        const flower = new THREE.Mesh(new THREE.OctahedronGeometry(0.095, 0), matAcc);
+        flower.position.set(-0.22, 0.32, 0.12); head.add(flower);
+      } else if (hs === 'goggles') {
+        const gL = new THREE.Mesh(new THREE.CylinderGeometry(0.085, 0.085, 0.06, 10), matAcc);
+        gL.rotation.x = Math.PI / 2; gL.position.set(-0.1, 0.32, 0.23);
+        const gR = gL.clone(); gR.position.x = 0.1; head.add(gL, gR);
+      } else if (hs === 'shades') {
+        const shades = new THREE.Mesh(new THREE.BoxGeometry(0.34, 0.09, 0.08), matAcc);
+        shades.position.set(0, 0.22, 0.24); head.add(shades);
+      } else if (hs === 'glasses') {
+        const gL = new THREE.Mesh(new THREE.TorusGeometry(0.065, 0.015, 6, 12), matAcc);
+        gL.position.set(-0.09, 0.21, 0.24);
+        const gR = gL.clone(); gR.position.x = 0.09; head.add(gL, gR);
       }
 
       // Arms
       function makeArm(side) {
         const arm = new THREE.Group();
-        arm.position.set(side * 0.36 * sw * s, 0.56 * s, 0);
-        const upper = new THREE.Mesh(new THREE.CylinderGeometry(0.085 * s, 0.075 * s, 0.48 * s, 10), matSkin);
-        upper.position.y = -0.22 * s; upper.castShadow = true; arm.add(upper);
-        const sleeve = new THREE.Mesh(new THREE.CylinderGeometry(0.1 * s, 0.095 * s, 0.18 * s, 10), matPrimary);
-        sleeve.position.y = -0.06 * s; arm.add(sleeve);
-        const hand = new THREE.Mesh(new THREE.SphereGeometry(0.08 * s, 8, 8), matSkin);
-        hand.position.y = -0.47 * s; arm.add(hand);
+        arm.position.set(side * 0.36 * sw, 0.56, 0);
+        const upper = new THREE.Mesh(SharedGeo.arm, matSkin); upper.position.y = -0.22; arm.add(upper);
+        const sleeve = new THREE.Mesh(SharedGeo.sleeve, matPrimary); sleeve.position.y = -0.06; arm.add(sleeve);
+        const hand = new THREE.Mesh(SharedGeo.hand, matSkin); hand.position.y = -0.47; arm.add(hand);
         return arm;
       }
-      const leftArm = makeArm(-1);
-      const rightArm = makeArm(1);
+      const leftArm = makeArm(-1), rightArm = makeArm(1);
       torso.add(leftArm, rightArm);
 
       // Legs
       function makeLeg(side) {
         const leg = new THREE.Group();
-        leg.position.set(side * 0.16 * sw * s, -0.08 * s, 0);
-        const thigh = new THREE.Mesh(new THREE.CylinderGeometry(0.11 * s, 0.09 * s, 0.56 * s, 10), matSkin);
-        thigh.position.y = -0.28 * s; thigh.castShadow = true; leg.add(thigh);
-        const shortLeg = new THREE.Mesh(new THREE.CylinderGeometry(0.125 * s, 0.12 * s, 0.24 * s, 10), matShorts);
-        shortLeg.position.y = -0.1 * s; leg.add(shortLeg);
-        const shoe = new THREE.Mesh(new THREE.BoxGeometry(0.18 * s, 0.14 * s, 0.34 * s), matShoe);
-        shoe.position.set(0, -0.62 * s, 0.07 * s); shoe.castShadow = true; leg.add(shoe);
-        const sole = new THREE.Mesh(new THREE.BoxGeometry(0.19 * s, 0.05 * s, 0.36 * s), matWhite);
-        sole.position.set(0, -0.68 * s, 0.07 * s); leg.add(sole);
+        leg.position.set(side * 0.16 * sw, -0.08, 0);
+        const thigh = new THREE.Mesh(SharedGeo.thigh, matSkin); thigh.position.y = -0.28; leg.add(thigh);
+        const shortLeg = new THREE.Mesh(SharedGeo.shortLeg, matShorts); shortLeg.position.y = -0.1; leg.add(shortLeg);
+        const shoe = new THREE.Mesh(SharedGeo.shoe, matShoe); shoe.position.set(0, -0.62, 0.07); leg.add(shoe);
+        const sole = new THREE.Mesh(SharedGeo.sole, matWhite); sole.position.set(0, -0.68, 0.07); leg.add(sole);
         return leg;
       }
-      const leftLeg = makeLeg(-1);
-      const rightLeg = makeLeg(1);
+      const leftLeg = makeLeg(-1), rightLeg = makeLeg(1);
       pelvis.add(leftLeg, rightLeg);
 
-      // Prism Shield Bubble (hidden unless shield power-up active)
       const shieldMesh = new THREE.Mesh(
-        new THREE.SphereGeometry(1.15 * s, 16, 16),
-        new THREE.MeshStandardMaterial({ color: 0x38bdf8, emissive: 0x0ea5e9, emissiveIntensity: 0.5, transparent: true, opacity: 0.32, wireframe: false })
+        SharedGeo.shield,
+        new THREE.MeshStandardMaterial({ color: 0x38bdf8, emissive: 0x0ea5e9, emissiveIntensity: 0.5, transparent: true, opacity: 0.32 })
       );
-      shieldMesh.position.y = 1.05 * s;
-      shieldMesh.visible = false;
-      root.add(shieldMesh);
+      shieldMesh.position.y = 1.05; shieldMesh.visible = false;
+      rig.add(shieldMesh);
 
       if (withNameplate) {
         const hexStr = '#' + charDef.primary.toString(16).padStart(6, '0');
@@ -965,50 +897,47 @@
         root.add(nameplate);
       }
 
-      root.userData.parts = { pelvis, torso, head, leftArm, rightArm, leftLeg, rightLeg, ponytail, shieldMesh, s };
+      root.userData.parts = { pelvis, torso, head, leftArm, rightArm, leftLeg, rightLeg, ponytail, shieldMesh };
       return root;
     }
 
     function animateCharacter(mesh, state, t, speedRatio = 0) {
       const p = mesh.userData.parts;
       if (!p) return;
-      const basePelvisY = 0.92 * p.s;
       p.torso.rotation.set(0, 0, 0);
       p.pelvis.rotation.set(0, 0, 0);
 
       if (state === 'run') {
         const freq = 10 + speedRatio * 7.5;
         const swing = Math.sin(t * freq) * (0.45 + speedRatio * 0.55);
-        p.leftLeg.rotation.x = swing;
-        p.rightLeg.rotation.x = -swing;
-        p.leftArm.rotation.x = -swing * 0.9;
-        p.rightArm.rotation.x = swing * 0.9;
+        p.leftLeg.rotation.x = swing; p.rightLeg.rotation.x = -swing;
+        p.leftArm.rotation.x = -swing * 0.9; p.rightArm.rotation.x = swing * 0.9;
         p.leftArm.rotation.z = 0.12; p.rightArm.rotation.z = -0.12;
         p.torso.rotation.x = 0.14 + speedRatio * 0.18;
-        p.pelvis.position.y = basePelvisY + Math.abs(Math.sin(t * freq)) * 0.12 * p.s;
+        p.pelvis.position.y = 0.92 + Math.abs(Math.sin(t * freq)) * 0.12;
         if (p.ponytail) p.ponytail.rotation.x = -0.8 - speedRatio * 0.5 + Math.sin(t * freq * 2) * 0.15;
       } else if (state === 'jump') {
         p.leftLeg.rotation.x = -0.65; p.rightLeg.rotation.x = 0.55;
         p.leftArm.rotation.x = -2.2; p.rightArm.rotation.x = -2.2;
         p.leftArm.rotation.z = 0.35; p.rightArm.rotation.z = -0.35;
-        p.pelvis.position.y = basePelvisY;
+        p.pelvis.position.y = 0.92;
       } else if (state === 'dive') {
-        p.pelvis.rotation.x = 1.15; p.pelvis.position.y = basePelvisY * 0.55;
+        p.pelvis.rotation.x = 1.15; p.pelvis.position.y = 0.52;
         p.leftArm.rotation.x = -2.7; p.rightArm.rotation.x = -2.7;
         p.leftLeg.rotation.x = 0.3; p.rightLeg.rotation.x = -0.2;
       } else if (state === 'stumble') {
         p.torso.rotation.x = -0.45; p.torso.rotation.z = Math.sin(t * 24) * 0.25;
         p.leftArm.rotation.x = -1.2; p.rightArm.rotation.x = -1.2;
-        p.pelvis.position.y = basePelvisY * 0.85;
+        p.pelvis.position.y = 0.78;
       } else if (state === 'victory' || state === 'emote') {
         const bounce = Math.abs(Math.sin(t * 7));
-        p.pelvis.position.y = basePelvisY + bounce * 0.25 * p.s;
+        p.pelvis.position.y = 0.92 + bounce * 0.25;
         p.leftArm.rotation.x = -2.6 + Math.sin(t * 14) * 0.25;
         p.rightArm.rotation.x = -2.6 - Math.sin(t * 14) * 0.25;
         p.leftArm.rotation.z = 0.35; p.rightArm.rotation.z = -0.35;
         p.leftLeg.rotation.x = Math.sin(t * 7) * 0.25; p.rightLeg.rotation.x = -Math.sin(t * 7) * 0.25;
       } else {
-        p.pelvis.position.y = basePelvisY + Math.sin(t * 3.5) * 0.04 * p.s;
+        p.pelvis.position.y = 0.92 + Math.sin(t * 3.5) * 0.04;
         p.leftArm.rotation.x = Math.sin(t * 3.5) * 0.08; p.rightArm.rotation.x = -Math.sin(t * 3.5) * 0.08;
         p.leftArm.rotation.z = 0.14; p.rightArm.rotation.z = -0.14;
         p.leftLeg.rotation.x = 0; p.rightLeg.rotation.x = 0;
@@ -1028,10 +957,12 @@
       init() {
         window.addEventListener('keydown', e => {
           this.keys[e.code] = true;
-          if (['Space', 'ArrowUp', 'ArrowDown', 'ArrowLeft', 'ArrowRight'].includes(e.code)) {
-            if (GameState.screen === 'race') e.preventDefault();
+          if (['Space', 'ArrowUp', 'ArrowDown', 'ArrowLeft', 'ArrowRight'].includes(e.code) && GameState.screen === 'race') {
+            e.preventDefault();
           }
-          if (e.code === 'Escape' && (GameState.screen === 'race' || GameState.screen === 'pause')) togglePause();
+          if ((e.code === 'Escape' || e.code === 'KeyP') && (GameState.screen === 'race' || GameState.screen === 'pause')) {
+            togglePause();
+          }
         });
         window.addEventListener('keyup', e => { this.keys[e.code] = false; });
         window.addEventListener('gamepadconnected', e => {
@@ -1040,7 +971,6 @@
         });
         window.addEventListener('gamepaddisconnected', () => this.updatePadBadges());
 
-        // Bind Touch Buttons
         const bindTouch = (id, prop) => {
           const el = document.getElementById(id);
           if (!el) return;
@@ -1048,9 +978,7 @@
           const off = (e) => { e.preventDefault(); this.touch[prop] = false; };
           el.addEventListener('touchstart', on, { passive: false });
           el.addEventListener('touchend', off, { passive: false });
-          el.addEventListener('mousedown', on);
-          el.addEventListener('mouseup', off);
-          el.addEventListener('mouseleave', off);
+          el.addEventListener('mousedown', on); el.addEventListener('mouseup', off); el.addEventListener('mouseleave', off);
         };
         bindTouch('tc-up', 'up'); bindTouch('tc-down', 'down');
         bindTouch('tc-left', 'left'); bindTouch('tc-right', 'right');
@@ -1072,7 +1000,7 @@
             const txt = document.getElementById(`txt-p${i+1}-pad`);
             if (dot && txt) {
               dot.className = connected ? 'w-2.5 h-2.5 rounded-full bg-emerald-400 shadow-[0_0_8px_#34d399]' : 'w-2.5 h-2.5 rounded-full bg-slate-500';
-              txt.textContent = connected ? `P${i+1}: PS5 CONNECTED` : `P${i+1}: KEYBOARD`;
+              txt.textContent = connected ? `PS5 P${i+1} CONNECTED` : `P${i+1}: KEYBOARD`;
             }
           }
         }
@@ -1096,17 +1024,17 @@
           if (this.keys['KeyA'] || (GameState.mode === '1p' && this.keys['ArrowLeft']) || this.touch.left) mx -= 1;
           if (this.keys['KeyD'] || (GameState.mode === '1p' && this.keys['ArrowRight']) || this.touch.right) mx += 1;
           if (this.keys['Space'] || this.touch.jump) jump = true;
-          if (this.keys['ShiftLeft'] || this.keys['ShiftRight'] || this.touch.sprint) sprint = true;
-          if (this.keys['KeyE'] || this.keys['KeyC'] || this.touch.dive) dive = true;
+          if (this.keys['ShiftLeft'] || this.touch.sprint) sprint = true;
+          if (this.keys['KeyE'] || this.keys['KeyF'] || this.touch.dive) dive = true;
           if (this.keys['KeyQ']) emote = true;
         } else {
           if (this.keys['ArrowUp']) mz -= 1;
           if (this.keys['ArrowDown']) mz += 1;
           if (this.keys['ArrowLeft']) mx -= 1;
           if (this.keys['ArrowRight']) mx += 1;
-          if (this.keys['ShiftRight'] || this.keys['Enter']) jump = true;
-          if (this.keys['Slash'] || this.keys['ControlRight']) sprint = true;
-          if (this.keys['Period']) dive = true;
+          if (this.keys['Enter'] || this.keys['Numpad0']) jump = true;
+          if (this.keys['ShiftRight']) sprint = true;
+          if (this.keys['Slash']) dive = true;
         }
 
         if (pad) {
@@ -1156,19 +1084,20 @@
         const down = ly > 0.55 || pad.buttons[13]?.pressed;
 
         if (this.menuCooldown <= 0 && (left || right || up || down)) {
-          this.menuCooldown = 0.2;
+          this.menuCooldown = 0.18;
           AudioEngine.sfxClick();
           if (GameState.screen === 'title') {
             GameState.menuFocus = (GameState.menuFocus + 1) % 2;
             updateTitleFocus();
           } else if (GameState.screen === 'charselect') {
-            const delta = (right || down) ? 1 : -1;
+            const delta = right ? 1 : left ? -1 : down ? 4 : -4;
             const n = CHARACTERS.length;
             GameState.p1CharIdx = (GameState.p1CharIdx + delta + n) % n;
             if (GameState.mode === '2p' && GameState.p1CharIdx === GameState.p2CharIdx) {
-              GameState.p1CharIdx = (GameState.p1CharIdx + delta + n) % n;
+              GameState.p1CharIdx = (GameState.p1CharIdx + 1) % n;
             }
-            refreshCharSelectUI();
+            refreshCharSelectUI(true);
+            triggerPreviewEmote(0);
           } else if (GameState.screen === 'courseselect') {
             const delta = (right || down) ? 1 : -1;
             const n = COURSES.length;
@@ -1195,12 +1124,13 @@
         if (pad2 && GameState.screen === 'charselect' && GameState.mode === '2p') {
           const lx2 = pad2.axes[0] || 0;
           if (this.menuCooldown <= 0 && (lx2 < -0.55 || lx2 > 0.55 || pad2.buttons[14]?.pressed || pad2.buttons[15]?.pressed)) {
-            this.menuCooldown = 0.2;
+            this.menuCooldown = 0.18;
             const d2 = (lx2 > 0.55 || pad2.buttons[15]?.pressed) ? 1 : -1;
             const n = CHARACTERS.length;
             GameState.p2CharIdx = (GameState.p2CharIdx + d2 + n) % n;
             if (GameState.p2CharIdx === GameState.p1CharIdx) GameState.p2CharIdx = (GameState.p2CharIdx + d2 + n) % n;
-            refreshCharSelectUI();
+            refreshCharSelectUI(false);
+            triggerPreviewEmote(1);
           }
           if (pad2.buttons[2]?.pressed) triggerPreviewEmote(1);
         }
@@ -1213,13 +1143,14 @@
     const GameState = {
       screen: 'title',
       mode: '1p',
+      fieldSize: 19, // 19 (All 19 Festival) or 8 (8 Racers Pro)
       menuFocus: 0,
       p1CharIdx: 0,
       p2CharIdx: 1,
       selectedCourseIdx: 0,
       championshipActive: false,
       championshipEventIdx: 0,
-      championshipPoints: [0, 0, 0, 0, 0, 0, 0],
+      championshipPoints: new Array(19).fill(0),
       raceTime: 0,
       raceStarted: false,
       raceFinished: false,
@@ -1240,29 +1171,21 @@
       renderer = new THREE.WebGLRenderer({ canvas, antialias: true, powerPreference: 'high-performance' });
       renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
       renderer.setSize(window.innerWidth, window.innerHeight);
-      renderer.shadowMap.enabled = true;
-      renderer.shadowMap.type = THREE.PCFSoftShadowMap;
       renderer.toneMapping = THREE.ACESFilmicToneMapping;
-      renderer.toneMappingExposure = 1.14;
+      renderer.toneMappingExposure = 1.15;
 
       scene = new THREE.Scene();
       cam1 = new THREE.PerspectiveCamera(62, window.innerWidth / window.innerHeight, 0.2, 650);
       cam2 = new THREE.PerspectiveCamera(62, window.innerWidth / window.innerHeight, 0.2, 650);
 
-      hemiLight = new THREE.HemisphereLight(0xdbeafe, 0x3b82f6, 0.9);
+      hemiLight = new THREE.HemisphereLight(0xdbeafe, 0x3b82f6, 0.95);
       scene.add(hemiLight);
 
       sunLight = new THREE.DirectionalLight(0xfff7ed, 1.35);
       sunLight.position.set(45, 85, 40);
-      sunLight.castShadow = true;
-      sunLight.shadow.mapSize.width = 2048; sunLight.shadow.mapSize.height = 2048;
-      sunLight.shadow.camera.near = 10; sunLight.shadow.camera.far = 280;
-      const d = 80;
-      sunLight.shadow.camera.left = -d; sunLight.shadow.camera.right = d;
-      sunLight.shadow.camera.top = d; sunLight.shadow.camera.bottom = -d;
       scene.add(sunLight);
 
-      createProceduralTextures();
+      createSharedResources();
       window.addEventListener('resize', onResize);
     }
 
@@ -1289,13 +1212,12 @@
     // =========================================================================
     // 8. PARTICLE SYSTEM & HYPE POPUPS
     // =========================================================================
-    function spawnParticles(pos, color, count = 10, spread = 4, up = 5, life = 0.7) {
+    function spawnParticles(pos, color, count = 8, spread = 4, up = 5, life = 0.65) {
       const parent = worldGroup || podiumGroup;
-      if (!parent) return;
-      const geo = new THREE.BoxGeometry(0.2, 0.2, 0.2);
+      if (!parent || particles.length > 220) return;
       const mat = new THREE.MeshBasicMaterial({ color });
       for (let i = 0; i < count; i++) {
-        const m = new THREE.Mesh(geo, mat);
+        const m = new THREE.Mesh(SharedGeo.particle, mat);
         m.position.copy(pos);
         parent.add(m);
         particles.push({
@@ -1328,7 +1250,7 @@
       const container = document.getElementById('hype-container');
       const el = document.createElement('div');
       const leftPct = GameState.mode === '2p' ? (playerIdx === 0 ? '25%' : '75%') : '50%';
-      el.className = `fixed top-1/3 font-black italic text-2xl sm:text-3xl title-glow hype-pop ${colorClass}`;
+      el.className = `fixed top-20 font-black italic text-2xl sm:text-3xl title-glow hype-pop ${colorClass}`;
       el.style.left = leftPct;
       el.textContent = text;
       container.appendChild(el);
@@ -1338,12 +1260,12 @@
     // =========================================================================
     // 9. 6-LEVEL 3D COURSE BUILDER (EASY -> ALMOST IMPOSSIBLE)
     // =========================================================================
-    function addClouds(parent, count = 24, color = 0xffffff) {
+    function addClouds(parent, count = 22, color = 0xffffff) {
       const mat = new THREE.MeshStandardMaterial({ color, roughness: 0.9 });
       for (let i = 0; i < count; i++) {
         const cg = new THREE.Group();
         for (let b = 0; b < 3; b++) {
-          const puff = new THREE.Mesh(new THREE.SphereGeometry(3.5 + Math.random()*3, 10, 10), mat);
+          const puff = new THREE.Mesh(new THREE.SphereGeometry(3.5 + Math.random()*3, 8, 8), mat);
           puff.position.set((b - 1) * 4, Math.random()*1.5, Math.random()*2);
           cg.add(puff);
         }
@@ -1357,19 +1279,19 @@
       const g = new THREE.Group(); g.position.set(x, y, z);
       const trunkMat = new THREE.MeshStandardMaterial({ color: 0x8b5a2b, roughness: 0.85 });
       if (isPalm) {
-        const trunk = new THREE.Mesh(new THREE.CylinderGeometry(0.3, 0.55, 7, 8), trunkMat);
+        const trunk = new THREE.Mesh(new THREE.CylinderGeometry(0.3, 0.55, 7, 7), trunkMat);
         trunk.position.y = 3.5; trunk.rotation.z = 0.12; g.add(trunk);
         const leafMat = new THREE.MeshStandardMaterial({ color: 0x22c55e, roughness: 0.6 });
-        for (let i = 0; i < 6; i++) {
+        for (let i = 0; i < 5; i++) {
           const leaf = new THREE.Mesh(new THREE.BoxGeometry(0.9, 0.14, 3.6), leafMat);
-          leaf.position.set(0.4, 7, 0); leaf.rotation.y = (i / 6) * Math.PI * 2; leaf.rotation.x = 0.35; g.add(leaf);
+          leaf.position.set(0.4, 7, 0); leaf.rotation.y = (i / 5) * Math.PI * 2; leaf.rotation.x = 0.35; g.add(leaf);
         }
       } else {
-        const trunk = new THREE.Mesh(new THREE.CylinderGeometry(0.35, 0.5, 3, 8), trunkMat);
+        const trunk = new THREE.Mesh(new THREE.CylinderGeometry(0.35, 0.5, 3, 7), trunkMat);
         trunk.position.y = 1.5; g.add(trunk);
         const folMat = new THREE.MeshStandardMaterial({ color: 0x16a34a, roughness: 0.7 });
-        const c1 = new THREE.Mesh(new THREE.ConeGeometry(2.4, 4.5, 8), folMat); c1.position.y = 4.6; g.add(c1);
-        const c2 = new THREE.Mesh(new THREE.ConeGeometry(1.8, 3.5, 8), folMat); c2.position.y = 6.8; g.add(c2);
+        const c1 = new THREE.Mesh(new THREE.ConeGeometry(2.4, 4.5, 7), folMat); c1.position.y = 4.6; g.add(c1);
+        const c2 = new THREE.Mesh(new THREE.ConeGeometry(1.8, 3.5, 7), folMat); c2.position.y = 6.8; g.add(c2);
       }
       parent.add(g);
     }
@@ -1379,27 +1301,25 @@
       worldGroup = new THREE.Group();
       scene.add(worldGroup);
 
-      // Theme Sky, Fog & Track Texture
       let trackTex = Textures.trackMeadow;
       if (courseId === 'meadow') {
         scene.background = new THREE.Color(0x60d5ff); scene.fog = new THREE.FogExp2(0x9be7ff, 0.0022);
-        trackTex = Textures.trackMeadow; addClouds(worldGroup, 24, 0xffffff);
+        trackTex = Textures.trackMeadow; addClouds(worldGroup, 22, 0xffffff);
       } else if (courseId === 'bay') {
         scene.background = new THREE.Color(0x38bdf8); scene.fog = new THREE.FogExp2(0x7dd3fc, 0.0024);
-        trackTex = Textures.trackBay; addClouds(worldGroup, 22, 0xffffff);
+        trackTex = Textures.trackBay; addClouds(worldGroup, 20, 0xffffff);
       } else if (courseId === 'canyon') {
         scene.background = new THREE.Color(0xfbbf24); scene.fog = new THREE.FogExp2(0xfde68a, 0.0024);
-        trackTex = Textures.trackCanyon; addClouds(worldGroup, 20, 0xfff7ed);
+        trackTex = Textures.trackCanyon; addClouds(worldGroup, 18, 0xfff7ed);
       } else if (courseId === 'temple') {
         scene.background = new THREE.Color(0x818cf8); scene.fog = new THREE.FogExp2(0xc4b5fd, 0.0026);
-        trackTex = Textures.trackTemple; addClouds(worldGroup, 28, 0xfef9c3);
+        trackTex = Textures.trackTemple; addClouds(worldGroup, 24, 0xfef9c3);
       } else if (courseId === 'volcano') {
         scene.background = new THREE.Color(0x4c1d95); scene.fog = new THREE.FogExp2(0x9a3412, 0.0028);
-        trackTex = Textures.trackVolcano; addClouds(worldGroup, 18, 0xfb923c);
+        trackTex = Textures.trackVolcano; addClouds(worldGroup, 16, 0xfb923c);
       } else {
-        // Celestial Chaos Citadel (Aurora Sky)
         scene.background = new THREE.Color(0x1e1b4b); scene.fog = new THREE.FogExp2(0x4c1d95, 0.0026);
-        trackTex = Textures.trackCelestial; addClouds(worldGroup, 26, 0xe879f9);
+        trackTex = Textures.trackCelestial; addClouds(worldGroup, 22, 0xe879f9);
       }
 
       const makeTrackMat = (len) => {
@@ -1415,7 +1335,6 @@
           : new THREE.MeshStandardMaterial({ color: matOrColor, roughness: 0.55, transparent: !!options.vanish, opacity: 1 });
         const mesh = new THREE.Mesh(new THREE.BoxGeometry(w, h, d), mat);
         mesh.position.set(x, y - h / 2, z);
-        mesh.receiveShadow = true; mesh.castShadow = true;
         worldGroup.add(mesh);
 
         if (options.trim) {
@@ -1428,7 +1347,7 @@
           mesh, baseX: x, baseY: y, baseZ: z, x, y, z, w, h, d,
           moving: options.moving || null,
           boostStrip: !!options.boostStrip,
-          conveyor: options.conveyor || 0, // +1 pushes forward (-Z), -1 pushes backward (+Z)
+          conveyor: options.conveyor || 0,
           vanish: !!options.vanish,
           vanishPhase: options.vanishPhase || 0,
           solid: true
@@ -1440,7 +1359,7 @@
       function addHurdle(x, y, z, w = 14) {
         const g = new THREE.Group(); g.position.set(x, y, z);
         const bar = new THREE.Mesh(new THREE.BoxGeometry(w, 0.42, 0.28), new THREE.MeshStandardMaterial({ map: Textures.hurdle }));
-        bar.position.y = 1.25; bar.castShadow = true;
+        bar.position.y = 1.25;
         const legMat = new THREE.MeshStandardMaterial({ color: 0xf8fafc, roughness: 0.4 });
         const legL = new THREE.Mesh(new THREE.BoxGeometry(0.22, 1.35, 0.7), legMat); legL.position.set(-w/2 + 0.3, 0.67, 0);
         const legR = legL.clone(); legR.position.x = w/2 - 0.3;
@@ -1450,10 +1369,10 @@
 
       function addSweeper(x, y, z, radius = 6.5, speed = 2.2) {
         const g = new THREE.Group(); g.position.set(x, y, z);
-        const post = new THREE.Mesh(new THREE.CylinderGeometry(0.65, 0.85, 2.2, 12), new THREE.MeshStandardMaterial({ color: 0xffd23f, roughness: 0.3 }));
+        const post = new THREE.Mesh(new THREE.CylinderGeometry(0.65, 0.85, 2.2, 10), new THREE.MeshStandardMaterial({ color: 0xffd23f, roughness: 0.3 }));
         post.position.y = 1.1; g.add(post);
-        const arm = new THREE.Mesh(new THREE.CylinderGeometry(0.32, 0.32, radius * 2, 10), new THREE.MeshStandardMaterial({ color: 0xff3b30, roughness: 0.4 }));
-        arm.rotation.z = Math.PI / 2; arm.position.y = 1.05; arm.castShadow = true;
+        const arm = new THREE.Mesh(new THREE.CylinderGeometry(0.32, 0.32, radius * 2, 8), new THREE.MeshStandardMaterial({ color: 0xff3b30, roughness: 0.4 }));
+        arm.rotation.z = Math.PI / 2; arm.position.y = 1.05;
         g.add(arm); worldGroup.add(g);
         obstacles.push({ type: 'sweeper', x, y, z, radius, speed, angle: Math.random() * Math.PI * 2, mesh: g });
       }
@@ -1462,21 +1381,21 @@
         const pivot = new THREE.Group(); pivot.position.set(x, y + 9, z);
         const rod = new THREE.Mesh(new THREE.CylinderGeometry(0.18, 0.18, 7.6, 8), new THREE.MeshStandardMaterial({ color: 0xe2e8f0 }));
         rod.position.y = -3.8; pivot.add(rod);
-        const hammer = new THREE.Mesh(new THREE.CylinderGeometry(1.1, 1.1, 2.8, 12), new THREE.MeshStandardMaterial({ color: 0xf43f5e, emissive: 0xbe123c, emissiveIntensity: 0.35 }));
-        hammer.rotation.z = Math.PI / 2; hammer.position.y = -7.6; hammer.castShadow = true;
+        const hammer = new THREE.Mesh(new THREE.CylinderGeometry(1.1, 1.1, 2.8, 10), new THREE.MeshStandardMaterial({ color: 0xf43f5e, emissive: 0xbe123c, emissiveIntensity: 0.35 }));
+        hammer.rotation.z = Math.PI / 2; hammer.position.y = -7.6;
         pivot.add(hammer); worldGroup.add(pivot);
         obstacles.push({ type: 'pendulum', x, y, z, amp, speed, phase: Math.random() * Math.PI * 2, mesh: pivot, curX: x });
       }
 
       function addBoulder(x, y, z, zStart, zEnd, speed = 16) {
-        const mesh = new THREE.Mesh(new THREE.DodecahedronGeometry(1.45, 1), new THREE.MeshStandardMaterial({ color: 0x92400e, roughness: 0.85 }));
-        mesh.position.set(x, y + 1.45, z); mesh.castShadow = true; worldGroup.add(mesh);
+        const mesh = new THREE.Mesh(new THREE.DodecahedronGeometry(1.45, 0), new THREE.MeshStandardMaterial({ color: 0x92400e, roughness: 0.85 }));
+        mesh.position.set(x, y + 1.45, z); worldGroup.add(mesh);
         obstacles.push({ type: 'boulder', x, y, z, zStart, zEnd, speed, mesh });
       }
 
       function addJumpPad(x, y, z, power = 24) {
         const mesh = new THREE.Mesh(
-          new THREE.CylinderGeometry(2.1, 2.4, 0.45, 18),
+          new THREE.CylinderGeometry(2.1, 2.4, 0.45, 16),
           new THREE.MeshStandardMaterial({ color: 0x00f5d4, emissive: 0x00a896, emissiveIntensity: 0.5, roughness: 0.25 })
         );
         mesh.position.set(x, y + 0.22, z); worldGroup.add(mesh);
@@ -1485,7 +1404,7 @@
 
       function addBoostRing(x, y, z) {
         const mesh = new THREE.Mesh(
-          new THREE.TorusGeometry(2.2, 0.24, 10, 24),
+          new THREE.TorusGeometry(2.2, 0.24, 8, 20),
           new THREE.MeshStandardMaterial({ color: 0xffd84d, emissive: 0xff9f1c, emissiveIntensity: 0.55, roughness: 0.2 })
         );
         mesh.position.set(x, y + 2.4, z); worldGroup.add(mesh);
@@ -1513,17 +1432,16 @@
 
       function addWindZone(x, y, z, w, d, forceX) {
         windZones.push({ x, y, z, w, d, forceX });
-        const mat = new THREE.MeshBasicMaterial({ color: 0x38bdf8, transparent: true, opacity: 0.14 });
-        const box = new THREE.Mesh(new THREE.BoxGeometry(w, 4, d), mat);
+        const box = new THREE.Mesh(new THREE.BoxGeometry(w, 4, d), new THREE.MeshBasicMaterial({ color: 0x38bdf8, transparent: true, opacity: 0.14 }));
         box.position.set(x, y + 2, z); worldGroup.add(box);
       }
 
       function addCheckpoint(x, y, z, index) {
         const g = new THREE.Group(); g.position.set(x, y, z);
         const archMat = new THREE.MeshStandardMaterial({ color: 0x38bdf8, emissive: 0x0284c7, emissiveIntensity: 0.45 });
-        const pL = new THREE.Mesh(new THREE.BoxGeometry(0.7, 6.5, 0.7), archMat); pL.position.set(-7.5, 3.25, 0);
-        const pR = pL.clone(); pR.position.x = 7.5;
-        const top = new THREE.Mesh(new THREE.BoxGeometry(15.7, 0.9, 0.9), archMat); top.position.set(0, 6.5, 0);
+        const pL = new THREE.Mesh(new THREE.BoxGeometry(0.7, 6.5, 0.7), archMat); pL.position.set(-8.5, 3.25, 0);
+        const pR = pL.clone(); pR.position.x = 8.5;
+        const top = new THREE.Mesh(new THREE.BoxGeometry(17.7, 0.9, 0.9), archMat); top.position.set(0, 6.5, 0);
         g.add(pL, pR, top); worldGroup.add(g);
         checkpoints.push({ x, y: y + 1.5, z, index });
       }
@@ -1531,158 +1449,144 @@
       function addFinishArch(x, y, z) {
         const g = new THREE.Group(); g.position.set(x, y, z);
         const pillarMat = new THREE.MeshStandardMaterial({ color: 0xffd23f, roughness: 0.3 });
-        const pL = new THREE.Mesh(new THREE.CylinderGeometry(0.65, 0.8, 10, 12), pillarMat); pL.position.set(-8.5, 5, 0);
-        const pR = pL.clone(); pR.position.x = 8.5;
-        const banner = new THREE.Mesh(new THREE.BoxGeometry(18, 2.4, 0.6), new THREE.MeshStandardMaterial({ map: Textures.checker }));
+        const pL = new THREE.Mesh(new THREE.CylinderGeometry(0.65, 0.8, 10, 10), pillarMat); pL.position.set(-9.5, 5, 0);
+        const pR = pL.clone(); pR.position.x = 9.5;
+        const banner = new THREE.Mesh(new THREE.BoxGeometry(20, 2.4, 0.6), new THREE.MeshStandardMaterial({ map: Textures.checker }));
         banner.position.set(0, 9.2, 0);
         g.add(pL, pR, banner); worldGroup.add(g);
         finishZ = z;
       }
 
-      // ==================== 6 DISTINCT LEVELS ====================
       if (courseId === 'meadow') {
-        // LEVEL 1: EASY - Sunlit Meadow Dash
-        addPlatform(0, 0, -45, 20, 2, 110, makeTrackMat(110), { trim: 0xffd23f });
+        addPlatform(0, 0, -45, 22, 2, 110, makeTrackMat(110), { trim: 0xffd23f });
         addStar(-3, 0, -20); addStar(0, 0, -26); addStar(3, 0, -32);
-        addHurdle(0, 0, -38, 16);
+        addHurdle(0, 0, -38, 18);
         addPowerup(0, 0, -52, 'turbo');
         addBoostRing(0, 0, -68);
         addJumpPad(0, 0, -94, 21);
 
-        addPlatform(0, 2, -162, 20, 2, 120, makeTrackMat(120), { trim: 0x38bdf8 });
+        addPlatform(0, 2, -162, 22, 2, 120, makeTrackMat(120), { trim: 0x38bdf8 });
         addCheckpoint(0, 2, -110, 1);
-        addHurdle(0, 2, -135, 16);
+        addHurdle(0, 2, -135, 18);
         addPowerup(-4, 2, -155, 'feather'); addPowerup(4, 2, -155, 'shield');
         addBoostRing(0, 2, -178);
         addStar(-2, 2, -195); addStar(2, 2, -205);
 
-        addPlatform(0, 2, -266, 20, 2, 96, makeTrackMat(96), { trim: 0xffd23f });
+        addPlatform(0, 2, -266, 22, 2, 96, makeTrackMat(96), { trim: 0xffd23f });
         addCheckpoint(0, 2, -226, 2);
-        addHurdle(0, 2, -248, 16);
+        addHurdle(0, 2, -248, 18);
         addBoostRing(0, 2, -272);
         addFinishArch(0, 2, -300);
 
         const meadowFloor = new THREE.Mesh(new THREE.PlaneGeometry(400, 500), new THREE.MeshStandardMaterial({ map: Textures.grass }));
         meadowFloor.rotation.x = -Math.PI / 2; meadowFloor.position.set(0, -4, -150); worldGroup.add(meadowFloor);
-        for (let z = 0; z > -310; z -= 32) {
-          addTree(worldGroup, -18, -4, z, false);
-          addTree(worldGroup, 18, -4, z - 14, false);
-        }
+        for (let z = 0; z > -310; z -= 34) { addTree(worldGroup, -19, -4, z, false); addTree(worldGroup, 19, -4, z - 14, false); }
 
       } else if (courseId === 'bay') {
-        // LEVEL 2: NORMAL - Emerald Bay Sprint
-        addPlatform(0, 0, -40, 18, 2, 100, makeTrackMat(100), { trim: 0xffffff });
+        addPlatform(0, 0, -40, 20, 2, 100, makeTrackMat(100), { trim: 0xffffff });
         addBoostRing(0, 0, -25);
-        addHurdle(0, 0, -44, 16); addHurdle(0, 0, -60, 16);
+        addHurdle(0, 0, -44, 18); addHurdle(0, 0, -60, 18);
         addPowerup(0, 0, -76, 'turbo');
         addJumpPad(0, 0, -86, 23);
 
-        addPlatform(0, 2, -144, 18, 2, 92, makeTrackMat(92), { trim: 0x00f5d4 });
+        addPlatform(0, 2, -144, 20, 2, 92, makeTrackMat(92), { trim: 0x00f5d4 });
         addCheckpoint(0, 2, -104, 1);
         addStar(-3, 2, -122); addStar(3, 2, -132);
-        addSweeper(0, 2, -150, 7.2, 2.2);
+        addSweeper(0, 2, -150, 7.6, 2.2);
         addPowerup(0, 2, -174, 'shield');
 
-        // Moving ferry platform
-        addPlatform(0, 2, -206, 12, 1.5, 22, 0x38bdf8, { moving: { axis: 'x', amp: 5, speed: 1.5, phase: 0 } });
+        addPlatform(0, 2, -206, 13, 1.5, 22, 0x38bdf8, { moving: { axis: 'x', amp: 5, speed: 1.5, phase: 0 } });
 
-        addPlatform(0, 2, -288, 18, 2, 130, makeTrackMat(130), { trim: 0xffd23f });
+        addPlatform(0, 2, -288, 20, 2, 130, makeTrackMat(130), { trim: 0xffd23f });
         addCheckpoint(0, 2, -232, 2);
         addBoostRing(-4, 2, -256); addBoostRing(4, 2, -278);
-        addHurdle(0, 2, -296, 16); addHurdle(0, 2, -314, 16);
+        addHurdle(0, 2, -296, 18); addHurdle(0, 2, -314, 18);
         addFinishArch(0, 2, -340);
 
         liquidTex = Textures.water;
         liquidMesh = new THREE.Mesh(new THREE.PlaneGeometry(500, 600), new THREE.MeshStandardMaterial({ map: liquidTex, roughness: 0.25 }));
         liquidMesh.rotation.x = -Math.PI / 2; liquidMesh.position.set(0, -6, -180); worldGroup.add(liquidMesh);
-        for (let z = 0; z > -350; z -= 34) {
-          addTree(worldGroup, -15, -2, z, true); addTree(worldGroup, 15, -2, z - 16, true);
-        }
+        for (let z = 0; z > -350; z -= 36) { addTree(worldGroup, -17, -2, z, true); addTree(worldGroup, 17, -2, z - 16, true); }
 
       } else if (courseId === 'canyon') {
-        // LEVEL 3: MEDIUM - Sunlit Canyon Run
-        addPlatform(0, 0, -32, 16, 2, 84, makeTrackMat(84), { trim: 0xffd23f });
-        addHurdle(0, 0, -30, 14);
+        addPlatform(0, 0, -32, 18, 2, 84, makeTrackMat(84), { trim: 0xffd23f });
+        addHurdle(0, 0, -30, 16);
         addBoulder(-3.5, 0, -65, -70, -18, 15);
         addBoulder(3.5, 0, -45, -70, -18, 17);
         addJumpPad(0, 0, -70, 23);
 
-        addPlatform(0, 3, -124, 16, 2, 84, makeTrackMat(84), { trim: 0xf97316 });
+        addPlatform(0, 3, -124, 18, 2, 84, makeTrackMat(84), { trim: 0xf97316 });
         addCheckpoint(0, 3, -88, 1);
-        addSweeper(0, 3, -112, 6.8, 2.5);
-        addSweeper(0, 3, -136, 6.8, -2.5);
+        addSweeper(0, 3, -112, 7.2, 2.5);
+        addSweeper(0, 3, -136, 7.2, -2.5);
         addPowerup(0, 3, -154, 'feather');
 
-        addPlatform(0, 3, -182, 10, 1.5, 18, 0x38bdf8, { moving: { axis: 'x', amp: 6, speed: 1.8, phase: 0 } });
-        addPlatform(0, 4, -208, 10, 1.5, 18, 0x38bdf8, { moving: { axis: 'x', amp: 6, speed: 1.9, phase: Math.PI } });
+        addPlatform(0, 3, -182, 11, 1.5, 18, 0x38bdf8, { moving: { axis: 'x', amp: 6, speed: 1.8, phase: 0 } });
+        addPlatform(0, 4, -208, 11, 1.5, 18, 0x38bdf8, { moving: { axis: 'x', amp: 6, speed: 1.9, phase: Math.PI } });
 
-        addPlatform(0, 4, -296, 16, 2, 148, makeTrackMat(148), { trim: 0xffd23f });
+        addPlatform(0, 4, -296, 18, 2, 148, makeTrackMat(148), { trim: 0xffd23f });
         addCheckpoint(0, 4, -230, 2);
         addBoostRing(0, 4, -252);
         addBoulder(0, 4, -320, -335, -245, 20);
-        addSweeper(0, 4, -308, 7.2, 2.8);
+        addSweeper(0, 4, -308, 7.5, 2.8);
         addBoostRing(0, 4, -336);
         addFinishArch(0, 4, -360);
 
         const cliffMat = new THREE.MeshStandardMaterial({ color: 0xc2410c, roughness: 0.85 });
-        for (let z = 0; z > -370; z -= 42) {
-          const cL = new THREE.Mesh(new THREE.BoxGeometry(24, 34, 32), cliffMat); cL.position.set(-28, -4, z); worldGroup.add(cL);
-          const cR = new THREE.Mesh(new THREE.BoxGeometry(24, 38, 32), cliffMat); cR.position.set(28, -2, z - 12); worldGroup.add(cR);
+        for (let z = 0; z > -370; z -= 44) {
+          const cL = new THREE.Mesh(new THREE.BoxGeometry(24, 34, 32), cliffMat); cL.position.set(-30, -4, z); worldGroup.add(cL);
+          const cR = new THREE.Mesh(new THREE.BoxGeometry(24, 38, 32), cliffMat); cR.position.set(30, -2, z - 12); worldGroup.add(cR);
         }
         liquidTex = Textures.water;
         liquidMesh = new THREE.Mesh(new THREE.PlaneGeometry(340, 500), new THREE.MeshStandardMaterial({ map: liquidTex, transparent: true, opacity: 0.85 }));
         liquidMesh.rotation.x = -Math.PI / 2; liquidMesh.position.set(0, -14, -180); worldGroup.add(liquidMesh);
 
       } else if (courseId === 'temple') {
-        // LEVEL 4: HARD - Sky Temple Gauntlet
-        addPlatform(0, 0, -28, 15, 2, 76, makeTrackMat(76), { trim: 0xf472b6 });
-        addPendulum(0, 0, -36, 7.2, 2.4);
+        addPlatform(0, 0, -28, 18, 2, 76, makeTrackMat(76), { trim: 0xf472b6 });
+        addPendulum(0, 0, -36, 7.5, 2.4);
         addJumpPad(0, 0, -62, 25);
 
-        addPlatform(0, 6, -112, 14, 2, 76, makeTrackMat(76), { trim: 0xffd23f });
+        addPlatform(0, 6, -112, 16, 2, 76, makeTrackMat(76), { trim: 0xffd23f });
         addCheckpoint(0, 6, -80, 1);
-        addSweeper(0, 6, -104, 6.5, 2.8);
-        addSweeper(0, 6, -126, 6.5, -3.0);
+        addSweeper(0, 6, -104, 6.8, 2.8);
+        addSweeper(0, 6, -126, 6.8, -3.0);
         addPowerup(0, 6, -142, 'shield');
 
-        // Vanishing energy tiles
         addPlatform(-3.5, 6, -162, 6, 1.2, 14, 0x38bdf8, { vanish: true, vanishPhase: 0 });
         addPlatform(3.5, 6, -162, 6, 1.2, 14, 0xf472b6, { vanish: true, vanishPhase: Math.PI });
-        addPlatform(0, 7, -184, 9, 1.2, 16, 0x38bdf8, { moving: { axis: 'x', amp: 6.5, speed: 2.2, phase: 0 } });
+        addPlatform(0, 7, -184, 9.5, 1.2, 16, 0x38bdf8, { moving: { axis: 'x', amp: 6.5, speed: 2.2, phase: 0 } });
 
-        addPlatform(0, 8, -252, 14, 2, 100, makeTrackMat(100), { trim: 0xffd23f });
+        addPlatform(0, 8, -252, 16, 2, 100, makeTrackMat(100), { trim: 0xffd23f });
         addCheckpoint(0, 8, -210, 2);
         addPendulum(0, 8, -236, 7.5, 2.8);
         addPendulum(0, 8, -262, 7.5, -2.8);
         addPowerup(0, 8, -282, 'turbo');
         addJumpPad(0, 8, -296, 26);
 
-        addPlatform(0, 14, -346, 16, 2, 84, makeTrackMat(84), { trim: 0x00f5d4 });
+        addPlatform(0, 14, -346, 18, 2, 84, makeTrackMat(84), { trim: 0x00f5d4 });
         addCheckpoint(0, 14, -310, 3);
         addSweeper(0, 14, -338, 7.2, 3.2);
         addBoostRing(0, 14, -360);
         addFinishArch(0, 14, -380);
 
       } else if (courseId === 'volcano') {
-        // LEVEL 5: VERY HARD - Neon Volcano Peak
-        addPlatform(0, 0, -28, 14, 2, 76, makeTrackMat(76), { trim: 0xf97316 });
-        addHurdle(0, 0, -28, 12);
-        addSweeper(0, 0, -48, 6.5, 3.1);
+        addPlatform(0, 0, -28, 18, 2, 76, makeTrackMat(76), { trim: 0xf97316 });
+        addHurdle(0, 0, -28, 15);
+        addSweeper(0, 0, -48, 6.8, 3.1);
         addJumpPad(0, 0, -62, 26);
 
-        addPlatform(0, 5, -118, 14, 2, 84, makeTrackMat(84), { trim: 0xf43f5e });
+        addPlatform(0, 5, -118, 16, 2, 84, makeTrackMat(84), { trim: 0xf43f5e });
         addCheckpoint(0, 5, -82, 1);
         addBoulder(-3, 5, -140, -152, -90, 22);
         addBoulder(3, 5, -115, -152, -90, 24);
         addPendulum(0, 5, -124, 7.2, 3.0);
         addPowerup(0, 5, -150, 'shield');
 
-        // Narrow zig-zag crystal bridges
         addPlatform(-5, 5, -176, 6, 1.5, 26, 0xfb923c, { trim: 0xfef08a });
         addPlatform(5, 6, -206, 6, 1.5, 26, 0xfb923c, { trim: 0xfef08a });
         addPlatform(0, 7, -234, 9, 1.5, 16, 0xf43f5e, { moving: { axis: 'x', amp: 7, speed: 2.5, phase: 0 } });
 
-        addPlatform(0, 8, -324, 15, 2, 160, makeTrackMat(160), { trim: 0xfacc15 });
+        addPlatform(0, 8, -324, 16, 2, 160, makeTrackMat(160), { trim: 0xfacc15 });
         addCheckpoint(0, 8, -252, 2);
         addSweeper(0, 8, -282, 6.8, 3.3);
         addSweeper(0, 8, -304, 6.8, -3.5);
@@ -1697,19 +1601,16 @@
         liquidMesh.rotation.x = -Math.PI / 2; liquidMesh.position.set(0, -10, -200); worldGroup.add(liquidMesh);
 
       } else {
-        // LEVEL 6: ALMOST IMPOSSIBLE - Celestial Chaos Citadel
-        addPlatform(0, 0, -26, 14, 2, 72, makeTrackMat(72), { trim: 0x38bdf8 });
+        addPlatform(0, 0, -26, 18, 2, 72, makeTrackMat(72), { trim: 0x38bdf8 });
         addPowerup(0, 0, -22, 'shield');
         addPendulum(0, 0, -38, 7.2, 3.2);
         addSweeper(0, 0, -54, 6.6, 3.6);
 
-        // Alternating high-speed conveyor lanes
         addPlatform(-4, 0, -86, 6.5, 1.5, 42, new THREE.MeshStandardMaterial({ map: Textures.boostPad }), { conveyor: 1 });
         addPlatform(4, 0, -86, 6.5, 1.5, 42, 0xf43f5e, { conveyor: -1 });
         addBoostRing(-4, 0, -96);
 
-        // Checkpoint 1 + Vanishing Glass + Wind Gust
-        addPlatform(0, 0, -124, 14, 2, 28, makeTrackMat(28), { trim: 0xf472b6 });
+        addPlatform(0, 0, -124, 16, 2, 28, makeTrackMat(28), { trim: 0xf472b6 });
         addCheckpoint(0, 0, -116, 1);
         addPowerup(0, 0, -130, 'feather');
 
@@ -1718,19 +1619,17 @@
         addPlatform(0, 1, -180, 7.5, 1.2, 20, 0xe879f9, { vanish: true, vanishPhase: Math.PI });
         addWindZone(0, 1, -180, 16, 22, -11);
 
-        // Checkpoint 2 + Dual Counter-Rotating Sweepers + Pendulums
-        addPlatform(0, 2, -238, 14, 2, 88, makeTrackMat(88), { trim: 0xffd23f });
+        addPlatform(0, 2, -238, 16, 2, 88, makeTrackMat(88), { trim: 0xffd23f });
         addCheckpoint(0, 2, -202, 2);
         addSweeper(0, 2, -226, 6.8, 3.8);
         addSweeper(0, 2, -242, 6.8, -4.0);
         addPendulum(0, 2, -264, 7.5, 3.5);
         addJumpPad(0, 2, -278, 27);
 
-        // High-altitude precision islands + final gauntlet
         addPlatform(0, 9, -310, 9, 1.5, 18, 0x38bdf8, { moving: { axis: 'x', amp: 7.5, speed: 2.8, phase: 0 } });
         addPlatform(0, 10, -338, 9, 1.5, 18, 0xf472b6, { moving: { axis: 'x', amp: 7.5, speed: 3.0, phase: Math.PI } });
 
-        addPlatform(0, 11, -396, 15, 2, 92, makeTrackMat(92), { trim: 0x00f5d4 });
+        addPlatform(0, 11, -396, 16, 2, 92, makeTrackMat(92), { trim: 0x00f5d4 });
         addCheckpoint(0, 11, -358, 3);
         addPowerup(0, 11, -368, 'turbo');
         addPendulum(0, 11, -386, 7.6, 3.8);
@@ -1741,34 +1640,48 @@
     }
 
     // =========================================================================
-    // 10. 7-ATHLETE RACER PHYSICS, POWER-UPS, AI & CAMERA
+    // 10. 19-ATHLETE (OR 8-RACER) PHYSICS, POWER-UPS, AI & CAMERA
     // =========================================================================
     function createRacers() {
       racers = [];
-      const startXs = [-6, -4, -2, 0, 2, 4, 6];
-      CHARACTERS.forEach((charDef, idx) => {
+      let indices = CHARACTERS.map((_, i) => i);
+      if (GameState.fieldSize === 8) {
+        const chosen = [GameState.p1CharIdx];
+        if (GameState.mode === '2p') chosen.push(GameState.p2CharIdx);
+        const others = indices.filter(i => !chosen.includes(i)).sort(() => Math.random() - 0.5);
+        indices = [...chosen, ...others.slice(0, 8 - chosen.length)];
+      }
+
+      indices.forEach((charIdx, slotIdx) => {
+        const charDef = CHARACTERS[charIdx];
         let controlType = 'ai', playerIdx = -1;
-        if (idx === GameState.p1CharIdx) { controlType = 'human'; playerIdx = 0; }
-        else if (GameState.mode === '2p' && idx === GameState.p2CharIdx) { controlType = 'human'; playerIdx = 1; }
+        if (charIdx === GameState.p1CharIdx) { controlType = 'human'; playerIdx = 0; }
+        else if (GameState.mode === '2p' && charIdx === GameState.p2CharIdx) { controlType = 'human'; playerIdx = 1; }
+
+        // Staggered 2-row starting grid so all 19 fit cleanly on the starting straight
+        const col = slotIdx % 10;
+        const row = Math.floor(slotIdx / 10);
+        const startX = -7.2 + col * 1.6;
+        const startZ = row * 2.2;
 
         const mesh = buildCharacterMesh(charDef, true);
-        mesh.position.set(startXs[idx], 0, 0);
+        mesh.position.set(startX, 0, startZ);
         mesh.rotation.y = Math.PI;
         worldGroup.add(mesh);
 
         racers.push({
-          charIdx: idx, charDef, controlType, playerIdx, mesh,
-          pos: new THREE.Vector3(startXs[idx], 0, 0),
+          charIdx, charDef, controlType, playerIdx, mesh,
+          pos: new THREE.Vector3(startX, 0, startZ),
           vel: new THREE.Vector3(0, 0, 0),
           yaw: Math.PI, camYaw: 0,
           onGround: true, coyoteTime: 0, jumpBuffer: 0,
           stamina: 100, stars: 0,
           diveTimer: 0, stumbleTimer: 0, emoteTimer: 0, invulnTimer: 0,
           boostTimer: 0, featherTimer: 0, hasShield: false,
-          lastCheckpoint: new THREE.Vector3(startXs[idx], 1.5, 0),
+          lastCheckpoint: new THREE.Vector3(startX, 1.5, startZ),
           finished: false, finishTime: 0, animTime: Math.random() * 5,
-          aiLane: startXs[idx] * 0.65,
-          aiSkill: 0.89 + Math.random() * 0.13,
+          aiLane: (Math.random() - 0.5) * 10,
+          aiSkill: 0.87 + Math.random() * 0.15,
           prevJump: false, prevDive: false
         });
       });
@@ -1785,14 +1698,9 @@
       if (r.coyoteTime > 0) r.coyoteTime -= dt;
       if (r.jumpBuffer > 0) r.jumpBuffer -= dt;
 
-      if (r.mesh.userData.parts?.shieldMesh) {
-        r.mesh.userData.parts.shieldMesh.visible = r.hasShield;
-      }
+      if (r.mesh.userData.parts?.shieldMesh) r.mesh.userData.parts.shieldMesh.visible = r.hasShield;
 
-      if (!GameState.raceStarted) {
-        animateCharacter(r.mesh, 'idle', r.animTime);
-        return;
-      }
+      if (!GameState.raceStarted) { animateCharacter(r.mesh, 'idle', r.animTime); return; }
       if (r.finished) {
         r.vel.multiplyScalar(0.9);
         r.pos.addScaledVector(r.vel, dt);
@@ -1818,7 +1726,7 @@
         let targetX = r.aiLane;
         for (const p of platforms) {
           if (p.solid && r.pos.z <= p.z + p.d/2 + 12 && r.pos.z >= p.z - p.d/2 - 4) {
-            targetX = THREE.MathUtils.clamp(r.aiLane, p.x - p.w/2 + 1.5, p.x + p.w/2 - 1.5);
+            targetX = THREE.MathUtils.clamp(r.aiLane, p.x - p.w/2 + 1.4, p.x + p.w/2 - 1.4);
             break;
           }
         }
@@ -1847,11 +1755,8 @@
         r.vel.z = THREE.MathUtils.lerp(r.vel.z, mz * maxSpd, Math.min(1, accel * dt * 0.16));
       }
 
-      // Wind Gust Zones
       for (const wz of windZones) {
-        if (Math.abs(r.pos.x - wz.x) < wz.w/2 && Math.abs(r.pos.z - wz.z) < wz.d/2) {
-          r.vel.x += wz.forceX * dt;
-        }
+        if (Math.abs(r.pos.x - wz.x) < wz.w/2 && Math.abs(r.pos.z - wz.z) < wz.d/2) r.vel.x += wz.forceX * dt;
       }
 
       const horizSpd = Math.hypot(r.vel.x, r.vel.z);
@@ -1863,35 +1768,31 @@
         r.yaw += diff * Math.min(1, 12 * dt);
       }
 
-      // Jump (Feather Wing boosts jump height!)
       if (r.jumpBuffer > 0 && r.coyoteTime > 0 && r.stumbleTimer <= 0) {
         const jMul = r.featherTimer > 0 ? 1.35 : 1.0;
         r.vel.y = r.charDef.jumpForce * jMul;
         r.onGround = false; r.coyoteTime = 0; r.jumpBuffer = 0;
         if (r.controlType === 'human') {
-          AudioEngine.sfxJump();
-          Input.rumble(r.playerIdx, 0.18, 0.25, 70);
-          if (r.featherTimer > 0) spawnHypePopup('SUPER JUMP!', 'text-emerald-300', r.playerIdx);
+          AudioEngine.sfxJump(); Input.rumble(r.playerIdx, 0.18, 0.25, 70);
+          if (r.featherTimer > 0) spawnHypePopup('MEGA JUMP!', 'text-emerald-300', r.playerIdx);
         }
-        spawnParticles(r.pos, r.featherTimer > 0 ? 0x34d399 : 0xffffff, 7, 2.5, 2.5, 0.35);
+        spawnParticles(r.pos, r.featherTimer > 0 ? 0x34d399 : 0xffffff, 5, 2.5, 2.5, 0.32);
       }
 
-      // Athletic Dive
       if (diveEdge && r.diveTimer <= 0 && r.stumbleTimer <= 0 && r.stamina >= 15) {
         r.diveTimer = 0.42; r.stamina -= 15;
         const dirX = Math.sin(r.yaw), dirZ = Math.cos(r.yaw);
         r.vel.x = dirX * (maxSpd + r.charDef.diveBoost * 0.55);
         r.vel.z = dirZ * (maxSpd + r.charDef.diveBoost * 0.55);
         if (r.onGround) r.vel.y = 5.5;
-        if (r.controlType === 'human') { AudioEngine.sfxDive(); Input.rumble(r.playerIdx, 0.3, 0.4, 90); }
-        spawnParticles(r.pos, 0x00f5ff, 8, 3, 2, 0.4);
+        if (r.controlType === 'human') { AudioEngine.sfxDive(); Input.rumble(r.playerIdx, 0.3, 0.4, 90); GameState.shakeTimer = 0.1; }
+        spawnParticles(r.pos, 0x00f5ff, 6, 3, 2, 0.38);
       }
 
       r.vel.y -= 36 * dt;
       const prevY = r.pos.y;
       r.pos.addScaledVector(r.vel, dt);
 
-      // Platform Collisions
       r.onGround = false;
       for (const p of platforms) {
         if (!p.solid) continue;
@@ -1909,7 +1810,6 @@
         }
       }
 
-      // Jump Pads
       for (const jp of jumpPads) {
         if (Math.hypot(r.pos.x - jp.x, r.pos.z - jp.z) < jp.radius && Math.abs(r.pos.y - jp.y) < 1.6) {
           r.vel.y = jp.power; r.onGround = false;
@@ -1917,38 +1817,35 @@
             AudioEngine.sfxSpring(); Input.rumble(r.playerIdx, 0.4, 0.6, 130);
             spawnHypePopup('MEGA BOUNCE!', 'text-cyan-300', r.playerIdx);
           }
-          spawnParticles(r.pos, 0x00f5d4, 12, 4, 6, 0.5);
+          spawnParticles(r.pos, 0x00f5d4, 10, 4, 6, 0.45);
         }
       }
 
-      // Boost Rings
       for (const br of boostRings) {
         if (Math.hypot(r.pos.x - br.x, r.pos.z - br.z) < br.radius && Math.abs(r.pos.y + 1.0 - br.y) < 2.6 && r.boostTimer < 0.8) {
           r.boostTimer = 1.8; r.stamina = Math.min(100, r.stamina + 40);
           if (r.controlType === 'human') {
             AudioEngine.sfxBoost(); Input.rumble(r.playerIdx, 0.25, 0.35, 110);
             GameState.shakeTimer = 0.14;
-            spawnHypePopup('TURBO RING!', 'text-amber-300', r.playerIdx);
+            spawnHypePopup('TURBO SURGE!', 'text-amber-300', r.playerIdx);
           }
-          spawnParticles(br.mesh.position, 0xffd84d, 14, 5, 4, 0.55);
+          spawnParticles(br.mesh.position, 0xffd84d, 10, 5, 4, 0.5);
         }
       }
 
-      // Golden Stars
       for (const st of stars) {
         if (!st.collected && Math.hypot(r.pos.x - st.x, r.pos.z - st.z) < 1.5 && Math.abs(r.pos.y + 1.0 - st.y) < 1.8) {
           st.collected = true; st.mesh.visible = false;
           r.stars++; r.stamina = Math.min(100, r.stamina + 12);
           if (r.controlType === 'human') AudioEngine.sfxStar();
-          spawnParticles(st.mesh.position, 0xffe066, 8, 3, 3, 0.4);
+          spawnParticles(st.mesh.position, 0xffe066, 6, 3, 3, 0.38);
         }
       }
 
-      // Power-Up Orbs
       for (const pu of powerups) {
         if (pu.cooldown <= 0 && Math.hypot(r.pos.x - pu.x, r.pos.z - pu.z) < 1.7 && Math.abs(r.pos.y + 1.0 - pu.y) < 2.0) {
           pu.cooldown = 4.0; pu.mesh.visible = false;
-          if (pu.kind === 'turbo') { r.boostTimer = 3.2; r.stamina = 100; }
+          if (pu.kind === 'turbo') { r.boostTimer = 5.0; r.stamina = 100; }
           else if (pu.kind === 'feather') { r.featherTimer = 6.0; }
           else if (pu.kind === 'shield') { r.hasShield = true; }
           if (r.controlType === 'human') {
@@ -1956,28 +1853,21 @@
             const labels = { turbo: '⚡ TURBO LIGHTNING!', feather: '🪽 FEATHER WING!', shield: '🛡️ PRISM SHIELD!' };
             spawnHypePopup(labels[pu.kind], 'text-yellow-300', r.playerIdx);
           }
-          spawnParticles(pu.mesh.position, 0x38bdf8, 16, 6, 5, 0.6);
+          spawnParticles(pu.mesh.position, 0x38bdf8, 12, 6, 5, 0.55);
         }
       }
 
-      // Obstacles (Hurdles, Sweepers, Pendulums, Boulders)
       const hitObstacle = () => {
         if (r.hasShield) {
           r.hasShield = false; r.invulnTimer = 1.0;
-          if (r.controlType === 'human') {
-            AudioEngine.sfxShieldBreak();
-            spawnHypePopup('SHIELD BLOCK!', 'text-cyan-300', r.playerIdx);
-          }
-          spawnParticles(r.pos, 0x38bdf8, 16, 6, 5, 0.5);
+          if (r.controlType === 'human') { AudioEngine.sfxShieldBreak(); spawnHypePopup('SHIELD SMASH!', 'text-cyan-300', r.playerIdx); }
+          spawnParticles(r.pos, 0x38bdf8, 12, 6, 5, 0.45);
           return;
         }
         r.stumbleTimer = 0.55 * r.charDef.stability;
         r.invulnTimer = 1.0;
         r.vel.y = 6.5; r.vel.z = 5.5;
-        if (r.controlType === 'human') {
-          AudioEngine.sfxBonk(); Input.rumble(r.playerIdx, 0.65, 0.85, 160);
-          GameState.shakeTimer = 0.2;
-        }
+        if (r.controlType === 'human') { AudioEngine.sfxBonk(); Input.rumble(r.playerIdx, 0.65, 0.85, 160); GameState.shakeTimer = 0.18; }
       };
 
       if (r.invulnTimer <= 0 && r.boostTimer <= 1.8) {
@@ -1998,28 +1888,22 @@
         }
       }
 
-      // Checkpoints
       for (const cp of checkpoints) {
         if (r.pos.z <= cp.z && r.lastCheckpoint.z > cp.z + 1) {
-          r.lastCheckpoint.set(cp.x + (r.charIdx - 3) * 1.4, cp.y, cp.z);
-          if (r.controlType === 'human') {
-            AudioEngine.sfxCheckpoint();
-            spawnHypePopup('CHECKPOINT!', 'text-emerald-300', r.playerIdx);
-          }
+          r.lastCheckpoint.set(cp.x + ((r.charIdx % 9) - 4) * 1.1, cp.y, cp.z);
+          if (r.controlType === 'human') { AudioEngine.sfxCheckpoint(); spawnHypePopup('CHECKPOINT!', 'text-emerald-300', r.playerIdx); }
         }
       }
 
-      // Fall Respawn
       if (r.pos.y < -16) {
         r.pos.copy(r.lastCheckpoint); r.vel.set(0, 0, 0); r.invulnTimer = 1.2;
         if (r.controlType === 'human') showToast(`${r.charDef.name} respawned at Checkpoint!`);
       }
 
-      // Finish Line
       if (r.pos.z <= finishZ && !r.finished) {
         r.finished = true; r.finishTime = GameState.raceTime;
-        spawnParticles(r.pos.clone().add(new THREE.Vector3(0, 2, 0)), 0xffd84d, 30, 11, 11, 1.3);
-        spawnParticles(r.pos.clone().add(new THREE.Vector3(0, 2, 0)), 0x00f5ff, 24, 11, 11, 1.3);
+        spawnParticles(r.pos.clone().add(new THREE.Vector3(0, 2, 0)), 0xffd84d, 22, 11, 11, 1.2);
+        spawnParticles(r.pos.clone().add(new THREE.Vector3(0, 2, 0)), 0x00f5ff, 18, 11, 11, 1.2);
         if (r.controlType === 'human') {
           AudioEngine.sfxVictory(); Input.rumble(r.playerIdx, 0.7, 0.9, 320);
           spawnHypePopup('🏁 FINISH! 🏁', 'text-amber-300', r.playerIdx);
@@ -2027,9 +1911,9 @@
         checkRaceCompletion();
       }
 
-      if (r.onGround && horizSpd > 10 && Math.random() < 0.25) {
+      if (r.controlType === 'human' && r.onGround && horizSpd > 10 && Math.random() < 0.28) {
         const trailCol = r.boostTimer > 0 ? [0xff4d8d, 0xffd84d, 0x00f5ff][Math.floor(Math.random()*3)] : (isSprinting ? 0x38bdf8 : 0xfef3c7);
-        spawnParticles(r.pos, trailCol, 1, 1.2, 1.2, 0.28);
+        spawnParticles(r.pos, trailCol, 1, 1.2, 1.2, 0.25);
       }
 
       r.mesh.position.copy(r.pos);
@@ -2048,8 +1932,8 @@
       const sinY = Math.sin(racer.camYaw), cosY = Math.cos(racer.camYaw);
       const desiredPos = new THREE.Vector3(racer.pos.x + sinY * dist, racer.pos.y + height, racer.pos.z + cosY * dist);
       if (GameState.shakeTimer > 0) {
-        desiredPos.x += (Math.random() - 0.5) * 0.45;
-        desiredPos.y += (Math.random() - 0.5) * 0.45;
+        desiredPos.x += (Math.random() - 0.5) * 0.42;
+        desiredPos.y += (Math.random() - 0.5) * 0.42;
       }
       cam.position.lerp(desiredPos, Math.min(1, 9 * dt));
       cam.lookAt(racer.pos.x, racer.pos.y + 1.6, racer.pos.z - 5);
@@ -2098,6 +1982,14 @@
       document.getElementById('btn-play-2p').classList.toggle('focused', GameState.menuFocus === 1);
     }
 
+    function setFieldSize(size) {
+      GameState.fieldSize = size;
+      const b19 = document.getElementById('btn-field-19');
+      const b8 = document.getElementById('btn-field-8');
+      b19.className = size === 19 ? 'px-4 py-1.5 rounded-full text-xs font-black tracking-wide bg-amber-400 text-slate-950 transition' : 'px-4 py-1.5 rounded-full text-xs font-black tracking-wide text-slate-200 hover:text-white transition';
+      b8.className = size === 8 ? 'px-4 py-1.5 rounded-full text-xs font-black tracking-wide bg-cyan-400 text-slate-950 transition' : 'px-4 py-1.5 rounded-full text-xs font-black tracking-wide text-slate-200 hover:text-white transition';
+    }
+
     function openTitle() {
       GameState.screen = 'title';
       GameState.championshipActive = false;
@@ -2120,12 +2012,14 @@
     function openCharSelect() {
       GameState.screen = 'charselect';
       showScreen('screen-charselect');
+      const fieldTxt = GameState.fieldSize === 19 ? 'ALL 19 FESTIVAL' : '8 RACERS (PRO)';
       document.getElementById('char-mode-subtitle').textContent = GameState.mode === '2p'
-        ? '2P SPLIT-SCREEN MULTIPLAYER • ALL 7 RACE TOGETHER!'
-        : '1P ADVENTURE MODE • ALL 7 RACE TOGETHER!';
+        ? `2P SPLIT-SCREEN • ${fieldTxt}`
+        : `1P ADVENTURE • ${fieldTxt}`;
       document.getElementById('p2-stat-panel').classList.toggle('hidden-screen', GameState.mode !== '2p');
+      document.getElementById('p2-hint-txt').classList.toggle('hidden-screen', GameState.mode !== '2p');
       buildCharSelectScene();
-      refreshCharSelectUI();
+      refreshCharSelectUI(false);
       onResize();
     }
 
@@ -2140,20 +2034,20 @@
         new THREE.CylinderGeometry(10, 11, 1.2, 32),
         new THREE.MeshStandardMaterial({ map: Textures.trackBay, roughness: 0.5 })
       );
-      floor.position.y = -0.6; floor.receiveShadow = true;
+      floor.position.set(1.8, -0.6, 0);
       previewGroup.add(floor);
 
       const pedMat1 = new THREE.MeshStandardMaterial({ color: 0x00e5ff, roughness: 0.3 });
       const pedMat2 = new THREE.MeshStandardMaterial({ color: 0xff4d8d, roughness: 0.3 });
       if (GameState.mode === '1p') {
         const p1 = new THREE.Mesh(new THREE.CylinderGeometry(1.5, 1.7, 0.4, 24), pedMat1);
-        p1.position.set(0, 0.2, 0); previewGroup.add(p1);
+        p1.position.set(2.0, 0.2, 0); previewGroup.add(p1);
       } else {
-        const p1 = new THREE.Mesh(new THREE.CylinderGeometry(1.4, 1.6, 0.4, 24), pedMat1); p1.position.set(-1.9, 0.2, 0);
-        const p2 = new THREE.Mesh(new THREE.CylinderGeometry(1.4, 1.6, 0.4, 24), pedMat2); p2.position.set(1.9, 0.2, 0);
+        const p1 = new THREE.Mesh(new THREE.CylinderGeometry(1.3, 1.5, 0.4, 24), pedMat1); p1.position.set(0.7, 0.2, 0);
+        const p2 = new THREE.Mesh(new THREE.CylinderGeometry(1.3, 1.5, 0.4, 24), pedMat2); p2.position.set(3.3, 0.2, 0);
         previewGroup.add(p1, p2);
       }
-      cam1.position.set(0, 2.6, 6.8); cam1.lookAt(0, 1.3, 0);
+      cam1.position.set(0, 2.7, 7.6); cam1.lookAt(0.5, 1.3, 0);
       rebuildPreviewCharacters();
     }
 
@@ -2161,26 +2055,26 @@
       previewMeshes.forEach(m => previewGroup.remove(m));
       previewMeshes = [];
       const m1 = buildCharacterMesh(CHARACTERS[GameState.p1CharIdx], false);
-      m1.position.set(GameState.mode === '2p' ? -1.9 : 0, 0.4, 0);
+      m1.position.set(GameState.mode === '2p' ? 0.7 : 2.0, 0.4, 0);
       previewGroup.add(m1); previewMeshes.push(m1);
 
       if (GameState.mode === '2p') {
         const m2 = buildCharacterMesh(CHARACTERS[GameState.p2CharIdx], false);
-        m2.position.set(1.9, 0.4, 0);
+        m2.position.set(3.3, 0.4, 0);
         previewGroup.add(m2); previewMeshes.push(m2);
       }
     }
 
     function triggerPreviewEmote(idx) {
-      previewEmoteTimers[idx] = 1.1;
+      previewEmoteTimers[idx] = 1.0;
       AudioEngine.sfxJump();
     }
 
-    function refreshCharSelectUI() {
+    function refreshCharSelectUI(scrollToP1 = false) {
       const c1 = CHARACTERS[GameState.p1CharIdx];
       document.getElementById('p1-char-name').textContent = c1.name;
       document.getElementById('p1-role-tag').textContent = c1.role;
-      document.getElementById('p1-char-desc').textContent = c1.desc;
+      document.getElementById('p1-char-desc').textContent = `${c1.tag} • ${c1.desc}`;
       document.getElementById('p1-bar-speed').style.width = c1.stats.speed + '%';
       document.getElementById('p1-bar-jump').style.width = c1.stats.jump + '%';
       document.getElementById('p1-bar-stamina').style.width = c1.stats.stamina + '%';
@@ -2190,7 +2084,7 @@
         const c2 = CHARACTERS[GameState.p2CharIdx];
         document.getElementById('p2-char-name').textContent = c2.name;
         document.getElementById('p2-role-tag').textContent = c2.role;
-        document.getElementById('p2-char-desc').textContent = c2.desc;
+        document.getElementById('p2-char-desc').textContent = `${c2.tag} • ${c2.desc}`;
         document.getElementById('p2-bar-speed').style.width = c2.stats.speed + '%';
         document.getElementById('p2-bar-jump').style.width = c2.stats.jump + '%';
         document.getElementById('p2-bar-stamina').style.width = c2.stats.stamina + '%';
@@ -2213,20 +2107,22 @@
               ${isP2 ? '<span class="px-1.5 py-0.5 rounded bg-pink-500 text-white text-[9px] font-black">P2</span>' : ''}
             </div>
           </div>
-          <div class="font-black text-sm leading-tight truncate">${ch.name}</div>
-          <div class="text-[10px] text-slate-300 font-semibold truncate">${ch.role}</div>
+          <div class="font-black text-xs sm:text-sm leading-tight truncate">${ch.name}</div>
+          <div class="text-[9px] text-cyan-200/80 font-bold truncate">${ch.tag}</div>
+          <div class="text-[9px] text-amber-300 font-semibold truncate">${ch.role}</div>
         `;
         btn.onclick = (e) => {
           AudioEngine.sfxClick();
           if (GameState.mode === '2p' && e.shiftKey) {
-            if (i !== GameState.p1CharIdx) GameState.p2CharIdx = i;
+            if (i !== GameState.p1CharIdx) { GameState.p2CharIdx = i; triggerPreviewEmote(1); }
           } else {
             if (GameState.mode === '2p' && i === GameState.p2CharIdx) GameState.p2CharIdx = GameState.p1CharIdx;
-            GameState.p1CharIdx = i;
+            GameState.p1CharIdx = i; triggerPreviewEmote(0);
           }
-          refreshCharSelectUI();
+          refreshCharSelectUI(false);
         };
         grid.appendChild(btn);
+        if (scrollToP1 && isP1) btn.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
       });
       if (previewGroup) rebuildPreviewCharacters();
     }
@@ -2258,11 +2154,7 @@
             <span>${c.length > 0 ? c.length + 'm' : '6 LEVELS'}</span>
           </div>
         `;
-        card.onclick = () => {
-          AudioEngine.sfxClick();
-          GameState.selectedCourseIdx = idx;
-          refreshCourseSelectUI();
-        };
+        card.onclick = () => { AudioEngine.sfxClick(); GameState.selectedCourseIdx = idx; refreshCourseSelectUI(); };
         container.appendChild(card);
       });
     }
@@ -2272,7 +2164,7 @@
       if (c.id === 'championship') {
         GameState.championshipActive = true;
         GameState.championshipEventIdx = 0;
-        GameState.championshipPoints = [0, 0, 0, 0, 0, 0, 0];
+        GameState.championshipPoints = new Array(CHARACTERS.length).fill(0);
         launchRace(COURSES[0].id);
       } else {
         GameState.championshipActive = false;
@@ -2346,26 +2238,26 @@
       document.getElementById('speed-lines').style.opacity = '0';
 
       const sorted = [...racers].sort((a, b) => a.finishTime - b.finishTime);
-      const ptsAward = [15, 12, 10, 8, 6, 4, 2];
       if (GameState.championshipActive) {
-        sorted.forEach((r, rank) => { GameState.championshipPoints[r.charIdx] += ptsAward[rank] || 1; });
+        sorted.forEach((r, rank) => { GameState.championshipPoints[r.charIdx] += Math.max(1, sorted.length - rank); });
       }
 
+      document.getElementById('podium-standings-hdr').textContent = `OFFICIAL STANDINGS (${sorted.length} ATHLETES)`;
       const list = document.getElementById('podium-results-list');
       list.innerHTML = '';
-      const medals = ['🥇', '🥈', '🥉', '4th', '5th', '6th', '7th'];
       sorted.forEach((r, idx) => {
+        const medal = idx === 0 ? '🥇' : idx === 1 ? '🥈' : idx === 2 ? '🥉' : `${idx + 1}th`;
         const tag = r.playerIdx === 0 ? '<span class="px-1.5 py-0.5 rounded bg-cyan-400 text-slate-950 text-[10px] font-black ml-1.5">P1</span>'
           : (r.playerIdx === 1 ? '<span class="px-1.5 py-0.5 rounded bg-pink-500 text-white text-[10px] font-black ml-1.5">P2</span>' : '');
         const ptsTxt = GameState.championshipActive ? `<span class="text-amber-300 font-black ml-2">${GameState.championshipPoints[r.charIdx]} pts</span>` : '';
         const row = document.createElement('div');
-        row.className = 'flex items-center justify-between bg-slate-900/75 rounded-xl px-3 py-1.5 border border-white/10 text-sm';
+        row.className = 'flex items-center justify-between bg-slate-900/75 rounded-xl px-3 py-1.5 border border-white/10 text-xs sm:text-sm';
         row.innerHTML = `
           <div class="flex items-center font-bold">
-            <span class="w-7 text-center mr-1.5">${medals[idx]}</span>
+            <span class="w-8 text-center mr-1.5">${medal}</span>
             <span>${r.charDef.name}</span>${tag}
           </div>
-          <div class="font-tech text-cyan-200">${r.finishTime.toFixed(2)}s ${ptsTxt}</div>
+          <div class="font-tech text-cyan-200">⭐${r.stars} • ${r.finishTime.toFixed(2)}s ${ptsTxt}</div>
         `;
         list.appendChild(row);
       });
@@ -2376,7 +2268,6 @@
         ? (isMoreCup ? `CHAMPIONSHIP LEVEL ${GameState.championshipEventIdx + 1}/6 COMPLETE` : '🏆 GRAND CHAMPIONSHIP FINAL 🏆')
         : 'EVENT COMPLETE';
 
-      // Build 3D Victory Podium (Top 3)
       clearSceneGroups();
       podiumGroup = new THREE.Group();
       scene.add(podiumGroup);
@@ -2386,9 +2277,7 @@
       const ground = new THREE.Mesh(new THREE.CylinderGeometry(14, 15, 1, 32), new THREE.MeshStandardMaterial({ map: Textures.grass }));
       ground.position.y = -0.5; podiumGroup.add(ground);
 
-      const heights = [2.6, 1.8, 1.2];
-      const xs = [0, -2.7, 2.7];
-      const colors = [0xffd84d, 0xe2e8f0, 0xd97736];
+      const heights = [2.6, 1.8, 1.2], xs = [0, -2.7, 2.7], colors = [0xffd84d, 0xe2e8f0, 0xd97736];
       previewMeshes = [];
       sorted.slice(0, 3).forEach((r, idx) => {
         const block = new THREE.Mesh(new THREE.BoxGeometry(2.2, heights[idx], 2.2), new THREE.MeshStandardMaterial({ color: colors[idx], roughness: 0.35 }));
@@ -2411,23 +2300,27 @@
       return `${String(mins).padStart(2,'0')}:${String(secs).padStart(2,'0')}.${String(ms).padStart(2,'0')}`;
     }
 
+    function ordinal(n) {
+      const s = ['th', 'st', 'nd', 'rd'], v = n % 100;
+      return n + (s[(v - 20) % 10] || s[v] || s[0]);
+    }
+
     function updateHUD() {
       document.getElementById('hud-timer').textContent = formatTime(GameState.raceTime);
       const ranked = [...racers].sort((a, b) => a.pos.z - b.pos.z);
-      const ord = ['1st', '2nd', '3rd', '4th', '5th', '6th', '7th'];
       let anyFast = false;
 
       [0, 1].forEach(pIdx => {
         if (pIdx === 1 && GameState.mode !== '2p') return;
         const r = racers.find(x => x.playerIdx === pIdx);
         if (!r) return;
-        const rankIdx = ranked.indexOf(r);
+        const rankNum = ranked.indexOf(r) + 1;
         const spdKmh = Math.round(Math.hypot(r.vel.x, r.vel.z) * 1.85);
         if (spdKmh > 42) anyFast = true;
         const prog = Math.min(100, Math.max(0, Math.round((-r.pos.z / Math.abs(finishZ)) * 100)));
 
         const pref = `hud-p${pIdx + 1}`;
-        document.getElementById(`${pref}-rank`).textContent = `${ord[rankIdx] || '7th'}/7`;
+        document.getElementById(`${pref}-rank`).textContent = `${ordinal(rankNum)}/${racers.length}`;
         document.getElementById(`${pref}-stars`).textContent = `⭐ ${r.stars}`;
         document.getElementById(`${pref}-speed`).textContent = `${spdKmh} km/h`;
         document.getElementById(`${pref}-stamina`).style.width = `${r.stamina}%`;
@@ -2479,7 +2372,6 @@
       } else if (GameState.screen === 'race') {
         if (GameState.raceStarted && !GameState.raceFinished) GameState.raceTime += dt;
 
-        // Moving & Vanishing Platforms
         platforms.forEach(p => {
           if (p.moving) {
             p.x = p.baseX + Math.sin(elapsed * p.moving.speed + p.moving.phase) * p.moving.amp;
@@ -2493,18 +2385,15 @@
           }
         });
 
-        // Obstacles
         obstacles.forEach(ob => {
           if (ob.type === 'sweeper') { ob.angle += ob.speed * dt; ob.mesh.rotation.y = ob.angle; }
           else if (ob.type === 'pendulum') {
             const ang = Math.sin(elapsed * ob.speed + ob.phase) * 0.85;
-            ob.mesh.rotation.z = ang;
-            ob.curX = ob.x + Math.sin(ang) * 7.6;
+            ob.mesh.rotation.z = ang; ob.curX = ob.x + Math.sin(ang) * 7.6;
           } else if (ob.type === 'boulder') {
             ob.z += ob.speed * dt;
             if (ob.z > ob.zEnd) ob.z = ob.zStart;
-            ob.mesh.position.z = ob.z;
-            ob.mesh.rotation.x += 5 * dt;
+            ob.mesh.position.z = ob.z; ob.mesh.rotation.x += 5 * dt;
           }
         });
 
@@ -2550,6 +2439,8 @@
     // 13. BUTTON EVENT BINDINGS & BOOTSTRAP
     // =========================================================================
     function bindUI() {
+      document.getElementById('btn-field-19').onclick = () => { AudioEngine.sfxClick(); setFieldSize(19); };
+      document.getElementById('btn-field-8').onclick = () => { AudioEngine.sfxClick(); setFieldSize(8); };
       document.getElementById('btn-play-1p').onclick = () => { AudioEngine.sfxClick(); startMode('1p'); };
       document.getElementById('btn-play-2p').onclick = () => { AudioEngine.sfxClick(); startMode('2p'); };
 
